@@ -1,17 +1,17 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "own": {
-    "awesome-agentic-ai-zh": 8982,
+    "awesome-agentic-ai-zh": 8993,
     "agent-board": 63,
     "agent-collab-skills": 36,
     "codex-delegate": 63,
-    "research-hub": 73,
-    "ai-research-skills": 710,
-    "academic-writing-skills": 512,
+    "research-hub": 74,
+    "ai-research-skills": 712,
+    "academic-writing-skills": 518,
     "zotero-skills": 84
   },
   "ownForks": {
-    "awesome-agentic-ai-zh": 1102,
+    "awesome-agentic-ai-zh": 1103,
     "agent-board": 7,
     "agent-collab-skills": 7,
     "codex-delegate": 7,
@@ -22,19 +22,19 @@
   },
   "upstream": {
     "morluto/rea": {
-      "stars": 485362,
+      "stars": 486614,
       "mergedPrs": 16
     },
     "ZhuLinsen/daily_stock_analysis": {
-      "stars": 75564,
+      "stars": 75681,
       "mergedPrs": 10
     },
     "BuilderIO/agent-native": {
-      "stars": 7815,
+      "stars": 7819,
       "mergedPrs": 4
     },
     "langchain-ai/openwiki": {
-      "stars": 18200,
+      "stars": 18220,
       "mergedPrs": 2
     },
     "Nanako0129/coralline": {
@@ -42,11 +42,11 @@
       "mergedPrs": 1
     },
     "NVIDIA/skills": {
-      "stars": 4248,
+      "stars": 4294,
       "mergedPrs": 1
     },
     "punkpeye/awesome-mcp-servers": {
-      "stars": 98685,
+      "stars": 98723,
       "mergedPrs": 1
     }
   }
