@@ -83,7 +83,7 @@ export const content = {
     { name: "codex-delegate", icon: "robot", en: "Hand coding work to Codex CLI and get a checked result back", zh: "把程式工作交給 Codex CLI，拿回可檢查的結果" },
     { name: "research-hub", icon: "book", en: "Zotero, Obsidian and NotebookLM in one workspace", zh: "把 Zotero、Obsidian、NotebookLM 接成一個工作區" },
     { name: "ai-research-skills", icon: "book", en: "A catalog of skills for research workflows", zh: "研究流程用的技能目錄" },
-    { name: "academic-writing-skills", icon: "paper", en: "Paper writing and revision with claims tied to evidence", zh: "論文寫作與修訂，主張都對得上證據" },
+    { name: "academic-writing-skills", icon: "paper", en: "Evidence-locked paper writing, 4-pass review & .docx/.tex checks (Claude, Codex, OpenClaw, Muse, Droid)", zh: "鎖定證據的論文寫作、四輪審稿與 .docx/.tex 一鍵體檢（Claude、Codex、OpenClaw、Muse、Droid）" },
     { name: "zotero-skills", icon: "paper", en: "Manage Zotero references by script", zh: "用程式管理 Zotero 文獻" },
   ],
 
