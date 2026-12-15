@@ -1,6 +1,6 @@
 /* Hand-written content of the GitHub profile README and its tiles (English and Traditional Chinese).
    scripts/build-profile.mjs draws the SVG files and both READMEs from this file plus scripts/profile-data.json (the numbers).
-   Wording comes from the website (home/render.cjs and home/prs.cjs in the wenyuchiou.github.io repo); copy it, do not reword it.
+   The research questions and project descriptions follow the bilingual website. The intro and code links are specific to this profile.
    A string marked NO-ZH below has no Traditional Chinese version on the website yet, so it stays English in the zh README. */
 
 const SITE = "https://wenyuchiou.github.io";
@@ -43,10 +43,21 @@ const FIG = {
   en: { human: "human", llm: "LLM", decision: "decision", feedback: "damage · payout" },
   zh: { human: "人類", llm: "LLM", decision: "決策", feedback: "損失 · 理賠" },
 };
-/* Background paragraph. First sentence: the earlier profile README. The rest: the website's About page (aboutPage.bio, first two paragraphs). */
+/* Readable without loading the SVGs. Link each study to its own implementation. */
+const studies = [
+  { href: "https://github.com/ethanyang28/LLM_ABM_Flood", en: "Flood decisions in a simulated city", zh: "模擬城市的防洪決策",
+    enText: "In our published study, households modeled with AI adopted flood protection more gradually than those following fixed rules.",
+    zhText: "在我們已發表的研究中，由 AI 模擬的家戶採取防洪措施的步調，比依循固定規則的家戶緩慢。" },
+  { href: "https://github.com/WenyuChiou/FLOODABM", en: "FLOODABM", zh: "FLOODABM",
+    enText: "I used 937 survey responses to model flood losses for 52,141 households in New Jersey.",
+    zhText: "我用 937 份問卷建立模型，模擬紐澤西州 52,141 戶的洪災損失。" },
+  { href: "https://github.com/WenyuChiou/household-spending-aging", en: "U.S. household spending", zh: "美國家戶支出",
+    enText: "Our preprint asks how an aging population could change what households spend and how gasoline prices affect the result.",
+    zhText: "我們的預印本探討人口老化可能如何改變家戶支出，以及汽油價格對結果的影響。" },
+];
 const BIO = {
-  en: "Originally from Taiwan, now based in Bethlehem, Pennsylvania. I do my doctoral research in Civil & Environmental Engineering at Lehigh University, in the Complex Adaptive Water Systems Lab. I began with empirical human behavior and human–water systems: survey design, psychometrics, and coupled flood-risk simulation. That foundation now informs how I evaluate generated behavior and design constraint-checked agent systems.",
-  zh: "來自台灣，目前居住在美國賓州 Bethlehem。我在理海大學 (Lehigh University) 土木與環境工程系的複雜適應水系統實驗室 (Complex Adaptive Water Systems Lab) 做博士研究。我的研究起點是人類行為與人類—水系統的實證研究：問卷設計、心理計量學，以及人類—洪災耦合風險模擬。這些基礎現在指引了我如何評估模型生成的行為，並設計具備限制檢查的代理系統。",
+  en: "I’m a Ph.D. candidate in Civil and Environmental Engineering at Lehigh University. My work began in field hydrology in Taiwan. Now I compare AI answers with household surveys, model flood losses, and build open-source tools for researchers.",
+  zh: "我是 Lehigh University 土木與環境工程博士候選人。從臺灣的野外水文研究出發，我現在用家戶問卷檢驗 AI 的回答，模擬洪災損失，也開發研究用的開源工具。",
 };
 /* The two paper cards carry only where the work stands and its question (Wenyu 2026-11-12: keep them small, no
    authorship lines; the full record is on Google Scholar). */
@@ -119,8 +130,8 @@ export const content = {
       loop: LOOP.en, bio: BIO.en, fig: FIG.en, research: `${SITE}/research/`,
       topics: TOPICS.map((t) => ({ title: t.en, q: t.enQ, how: t.enHow, alt: `${t.en}. ${t.enQ} ${t.enHow}` })),
       buttons: { website: "Website", scholar: "Google Scholar", linkedin: "LinkedIn", mail: "Email", cv: "CV", coffee: "Buy me a coffee" },
-      h: { research: "Research", projects: "Projects", merged: "Merged into other people’s projects", activity: "Activity" },
-      question: "How do people decide under flood risk, and what do those decisions change?",
+      h: { research: "Research and code", projects: "Open-source tools", merged: "Merged into other people’s projects", activity: "Activity" },
+      studies: studies.map(({ href, en, enText }) => ({ href, name: en, text: enText })),
       wrr: { chip: WRR.enChip, q: WRR.enQ, alt: `${WRR.enChip}. ${WRR.enQ}` },
       abm: { chip: ABM.enChip, q: ABM.enQ, alt: `${ABM.enChip}. ${ABM.enQ}` },
       forks: (n) => `${n} forks`,
@@ -147,8 +158,8 @@ export const content = {
       /* Labels that are names stay as they are (LinkedIn, Google Scholar, Email, CV), as on the website's zh page.
          The coffee label is the one the earlier zh README showed next to its coffee badge. */
       buttons: { website: "網站", scholar: "Google Scholar", linkedin: "LinkedIn", mail: "Email", cv: "CV", coffee: "支持我的開源專案" },
-      h: { research: "研究", projects: "專案", merged: "合併進別人專案的 PR", activity: "動態" },
-      question: "人在洪災風險下怎麼做決定？這些決定又改變了什麼？",
+      h: { research: "研究與程式碼", projects: "開源工具", merged: "合併進別人專案的 PR", activity: "動態" },
+      studies: studies.map(({ href, zh, zhText }) => ({ href, name: zh, text: zhText })),
       wrr: { chip: WRR.zhChip, q: WRR.zhQ.split("|").join(""), qLines: WRR.zhQ.split("|"), alt: `${WRR.zhChip}。${WRR.zhQ.split("|").join("")}` },
       abm: { chip: ABM.zhChip, q: ABM.zhQ.split("|").join(""), qLines: ABM.zhQ.split("|"), alt: `${ABM.zhChip}。${ABM.zhQ.split("|").join("")}` },
       forks: (n) => `${n} 個 fork`,

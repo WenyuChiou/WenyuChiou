@@ -12,10 +12,14 @@
 <a href="https://buymeacoffee.com/wenyuchiou"><img src="assets/profile/en/btn-coffee.svg" height="40" alt="Buy me a coffee"></a>
 </p>
 
-<p>Originally from Taiwan, now based in Bethlehem, Pennsylvania. I do my doctoral research in Civil &amp; Environmental Engineering at Lehigh University, in the Complex Adaptive Water Systems Lab. I began with empirical human behavior and human–water systems: survey design, psychometrics, and coupled flood-risk simulation. That foundation now informs how I evaluate generated behavior and design constraint-checked agent systems.</p>
+<p>I’m a Ph.D. candidate in Civil and Environmental Engineering at Lehigh University. My work began in field hydrology in Taiwan. Now I compare AI answers with household surveys, model flood losses, and build open-source tools for researchers.</p>
 
-<h3>Research</h3>
-<p><b>How do people decide under flood risk, and what do those decisions change?</b></p>
+<h3>Research and code</h3>
+<ul>
+<li><a href="https://github.com/ethanyang28/LLM_ABM_Flood"><b>Flood decisions in a simulated city</b></a> · In our published study, households modeled with AI adopted flood protection more gradually than those following fixed rules.</li>
+<li><a href="https://github.com/WenyuChiou/FLOODABM"><b>FLOODABM</b></a> · I used 937 survey responses to model flood losses for 52,141 households in New Jersey.</li>
+<li><a href="https://github.com/WenyuChiou/household-spending-aging"><b>U.S. household spending</b></a> · Our preprint asks how an aging population could change what households spend and how gasoline prices affect the result.</li>
+</ul>
 <p>
 <a href="https://wenyuchiou.github.io/research/#observatory-stage-human-evidence"><img src="assets/profile/en/topic-behavior.svg" width="33.65%" alt="Behavioral analysis. What do people report doing under flood risk? Survey design, psychometrics, and multi-group structural equation modeling."></a><a href="https://wenyuchiou.github.io/research/#observatory-stage-llm-evaluation"><img src="assets/profile/en/topic-evaluation.svg" width="33.65%" alt="AI evaluation. Do generated decisions correspond to measured human pathways? Human-versus-LLM pathway comparison with repeated-run stability checks."></a><a href="https://wenyuchiou.github.io/research/#observatory-stage-external-feedback"><img src="assets/profile/en/topic-coupled.svg" width="32.68%" alt="Coupled AI and environment systems. What changes after a decision enters the coupled environment? Agent-based modeling coupled to a catastrophe model."></a>
 </p>
@@ -23,7 +27,7 @@
 <a href="https://doi.org/10.1029/2025WR042111"><img src="assets/profile/en/research-wrr.svg" width="50.48%" alt="Published · Water Resources Research, 2026. Can LLM agents stand in for households in a human–water simulation?"></a><a href="https://wenyuchiou.github.io/work/floodabm/"><img src="assets/profile/en/research-floodabm.svg" width="49.51%" alt="In revision · Water Resources Research. FLOODABM: what do household flood choices cost over time?"></a>
 </p>
 
-<h3>Projects</h3>
+<h3>Open-source tools</h3>
 <p>
 <a href="https://github.com/WenyuChiou/awesome-agentic-ai-zh"><img src="assets/profile/en/repo-awesome-agentic-ai-zh.svg" width="100%" alt="awesome-agentic-ai-zh: A learning map for agentic AI that I write and maintain in three languages. 9,266 stars."></a>
 <a href="https://github.com/WenyuChiou/ai-research-skills"><img src="assets/profile/en/repo-ai-research-skills.svg" width="50.67%" alt="ai-research-skills: A catalog of skills for research workflows. 741 stars."></a><a href="https://github.com/WenyuChiou/academic-writing-skills"><img src="assets/profile/en/repo-academic-writing-skills.svg" width="49.32%" alt="academic-writing-skills: Evidence-locked paper writing, 4-pass review &amp; .docx/.tex checks (Claude, Codex, OpenClaw, Muse, Droid). 702 stars."></a>

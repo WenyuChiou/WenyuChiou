@@ -12,10 +12,14 @@
 <a href="https://buymeacoffee.com/wenyuchiou"><img src="assets/profile/zh-TW/btn-coffee.svg" height="40" alt="支持我的開源專案"></a>
 </p>
 
-<p>來自台灣，目前居住在美國賓州 Bethlehem。我在理海大學 (Lehigh University) 土木與環境工程系的複雜適應水系統實驗室 (Complex Adaptive Water Systems Lab) 做博士研究。我的研究起點是人類行為與人類—水系統的實證研究：問卷設計、心理計量學，以及人類—洪災耦合風險模擬。這些基礎現在指引了我如何評估模型生成的行為，並設計具備限制檢查的代理系統。</p>
+<p>我是 Lehigh University 土木與環境工程博士候選人。從臺灣的野外水文研究出發，我現在用家戶問卷檢驗 AI 的回答，模擬洪災損失，也開發研究用的開源工具。</p>
 
-<h3>研究</h3>
-<p><b>人在洪災風險下怎麼做決定？這些決定又改變了什麼？</b></p>
+<h3>研究與程式碼</h3>
+<ul>
+<li><a href="https://github.com/ethanyang28/LLM_ABM_Flood"><b>模擬城市的防洪決策</b></a> · 在我們已發表的研究中，由 AI 模擬的家戶採取防洪措施的步調，比依循固定規則的家戶緩慢。</li>
+<li><a href="https://github.com/WenyuChiou/FLOODABM"><b>FLOODABM</b></a> · 我用 937 份問卷建立模型，模擬紐澤西州 52,141 戶的洪災損失。</li>
+<li><a href="https://github.com/WenyuChiou/household-spending-aging"><b>美國家戶支出</b></a> · 我們的預印本探討人口老化可能如何改變家戶支出，以及汽油價格對結果的影響。</li>
+</ul>
 <p>
 <a href="https://wenyuchiou.github.io/zh/research/#observatory-stage-human-evidence"><img src="assets/profile/zh-TW/topic-behavior.svg" width="33.65%" alt="行為分析。人們在面臨洪災風險時會採取什麼行動？問卷設計、心理計量學，以及多群體結構方程式模型 (SEM)。"></a><a href="https://wenyuchiou.github.io/zh/research/#observatory-stage-llm-evaluation"><img src="assets/profile/zh-TW/topic-evaluation.svg" width="33.65%" alt="AI 評估。生成的決策是否與實測的人類路徑相符？比較人類與 LLM 的路徑，並進行重複執行的穩定性檢查。"></a><a href="https://wenyuchiou.github.io/zh/research/#observatory-stage-external-feedback"><img src="assets/profile/zh-TW/topic-coupled.svg" width="32.68%" alt="耦合 AI 與環境系統。當決策進入耦合環境後，會發生什麼改變？結合巨災模型的代理人基模型 (ABM)。"></a>
 </p>
@@ -23,7 +27,7 @@
 <a href="https://doi.org/10.1029/2025WR042111"><img src="assets/profile/zh-TW/research-wrr.svg" width="50.48%" alt="已發表 · Water Resources Research，2026。在人水系統模擬裡，LLM 代理能扮演家戶嗎？"></a><a href="https://wenyuchiou.github.io/zh/work/floodabm/"><img src="assets/profile/zh-TW/research-floodabm.svg" width="49.51%" alt="修改中 · Water Resources Research。FLOODABM：家戶面對洪災的選擇，長期下來要付出什麼？"></a>
 </p>
 
-<h3>專案</h3>
+<h3>開源工具</h3>
 <p>
 <a href="https://github.com/WenyuChiou/awesome-agentic-ai-zh"><img src="assets/profile/zh-TW/repo-awesome-agentic-ai-zh.svg" width="100%" alt="awesome-agentic-ai-zh：我自己寫、自己維護的 AI agent 學習地圖，三種語言。星數 9,266。"></a>
 <a href="https://github.com/WenyuChiou/ai-research-skills"><img src="assets/profile/zh-TW/repo-ai-research-skills.svg" width="50.67%" alt="ai-research-skills：研究流程用的技能目錄。星數 741。"></a><a href="https://github.com/WenyuChiou/academic-writing-skills"><img src="assets/profile/zh-TW/repo-academic-writing-skills.svg" width="49.32%" alt="academic-writing-skills：鎖定證據的論文寫作、四輪審稿與 .docx/.tex 一鍵體檢（Claude、Codex、OpenClaw、Muse、Droid）。星數 702。"></a>
