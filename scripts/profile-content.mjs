@@ -20,7 +20,7 @@ const TOPICS = [
   { key: "evaluation", stage: "llm-evaluation", pal: "iris", en: "AI evaluation", zh: "AI 評估",
     enQ: "Do generated decisions correspond to measured human pathways?", zhQ: "生成的決策是否與|實測的人類路徑相符？",
     enHow: "Human-versus-LLM pathway comparison with repeated-run stability checks.", zhHow: "比較人類與 LLM 的路徑，|並進行重複執行的穩定性檢查。" },
-  { key: "coupled", stage: "external-feedback", pal: "aqua", en: "Coupled AI and environment systems", zh: "耦合 AI 與環境系統",
+  { key: "coupled", stage: "external-feedback", pal: "sage", en: "Coupled AI and environment systems", zh: "耦合 AI 與環境系統",
     enQ: "What changes after a decision enters the coupled environment?", zhQ: "當決策進入耦合環境後，|會發生什麼改變？",
     enHow: "Agent-based modeling coupled to a catastrophe model.", zhHow: "結合巨災模型的代理人基模型 (ABM)。" },
 ];
@@ -113,7 +113,7 @@ export const content = {
 
   research: {
     wrr: { pal: "sand", icon: "robot", href: DOI },
-    abm: { pal: "aqua", icon: "env" },
+    abm: { pal: "sage", icon: "env" },
   },
   topics: TOPICS,
 

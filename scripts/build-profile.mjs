@@ -67,8 +67,8 @@ const tone = (stops, dark, light) => (v, max) => { let bg = ramp(stops)((v / max
   for (let k = 0; k < 24 && ratio(bg, fg) < 4.6; k++) bg = mix(bg, fg === light ? "#000000" : "#ffffff", 0.05);
   const soft = [0.2, 0.15, 0.1, 0.05].map((t) => mix(fg, bg, t)).find((c) => ratio(c, bg) >= 4.6) || fg;
   return [bg, fg, soft]; };
-const starTone = tone(["#12292f", "#8de4e6", "#f7d67f"], "#06282c", "#ecf4f2");
-const irisTone = tone(["#1a1c3a", "#d3d0fb"], "#1b1a3c", "#ecf4f2");
+const starTone = tone(["#dfe9d8", "#ece2b6", "#f4d78f"], "#2b2f1c", "#fffaf0");
+const irisTone = tone(["#f0ecf7", "#cdc3e8"], "#3b3162", "#fffaf0");
 const layout = (items, rows, total) => {
   const sorted = items.slice().sort((a, b) => b.v - a.v).map((x) => ({ ...x, w: Math.sqrt(x.v) })), max = sorted[0].v, out = []; let k = 0;
   for (const cnt of rows) { if (k >= sorted.length) break; const part = sorted.slice(k, k + cnt); k += cnt; out.push({ items: part, sum: part.reduce((a, x) => a + x.w, 0) }); }
@@ -101,13 +101,13 @@ const nest = (k, x, y, z, col) => bi(k, z).replace("<svg ", `<svg x="${x}" y="${
 const gi = (k, x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s / 48})" style="color:${col}" fill="none" stroke="${col}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</g>`;
 
 /* ---------- SVG frame ---------- */
-const PAL = { ink: ["#10242a", "#ecf4f2", "#a3b8b7", "#8de4e6"], deep: ["url(#dg)", "#ecf4f2", "#b9cfce", "#8de4e6"], aqua: ["#8de4e6", "#06282c", "#2a5b60", "#06282c"], sand: ["#f3ead6", "#1b2527", "#5c635f", "#1b2527"], iris: ["#d3d0fb", "#1b1a3c", "#4f4d7c", "#1b1a3c"], sun: ["#f7d67f", "#2a2106", "#6b5a26", "#2a2106"], moss: ["#aee6c2", "#0c2a1a", "#3d6650", "#0c2a1a"] };
-const DEFS = `<linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13444d"/><stop offset=".75" stop-color="#0b2026"/></linearGradient>`;
+/* [background, ink, soft ink]: the website's colours. Every pair is at least 4.5:1. */
+const PAL = { pine: ["#2f6b52", "#fffaf0", "#d9e8dc"], sage: ["#dfe9d8", "#24432f", "#4b6250"], sand: ["#f1e7d1", "#2b342d", "#5a6459"], iris: ["#e6e0f2", "#3b3162", "#5d5480"], sun: ["#f4d78f", "#33290c", "#665525"], moss: ["#c4dcbf", "#1f3f2c", "#3c5a47"], peach: ["#f7e2cd", "#5b2a14", "#75543f"] };
 const MONO = `ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace`;
 const makeSvg = (L) => {
   const DISP = `"Bricolage Grotesque","Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif${L.fontExtra}`;
   const BASE = `text{font-family:${DISP}}.m{font-family:${MONO}}.fillc{fill:currentColor;stroke:none}`;
-  return (W, H, body, title, css = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><title>${ex(title)}</title><style>${BASE}${css}</style><defs>${DEFS}</defs>${body}</svg>`;
+  return (W, H, body, title, css = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><title>${ex(title)}</title><style>${BASE}${css}</style>${body}</svg>`;
 };
 const lines = (arr, x, y, lh, attr) => arr.map((s, i) => `<text x="${x}" y="${y + i * lh}" ${attr}>${ex(s)}</text>`).join("");
 
@@ -232,7 +232,7 @@ function buildLocale(data, content, L) {
   const topicRow = topicTiles(svg, L, content.topics, kit);
   topicRow.forEach((t) => files.set(t.file, t.svg));
   const scholar = `https://scholar.google.com/citations?user=${content.scholarUser}&hl=${L.scholarHl}`;
-  const pills = [["website", "aqua", L.home], ["linkedin", "iris", content.linkedin], ["scholar", "sand", scholar], ["orcid", "moss", content.orcid], ["threads", "ink", content.threads], ["mail", "sun", content.mail], ["cv", "sand", L.cv], ["coffee", "deep", content.coffee]];
+  const pills = [["website", "pine", L.home], ["linkedin", "iris", content.linkedin], ["scholar", "sand", scholar], ["orcid", "moss", content.orcid], ["threads", "peach", content.threads], ["mail", "sun", content.mail], ["cv", "sand", L.cv], ["coffee", "sage", content.coffee]];
   const pillOut = pills.map(([k, pal, href]) => { files.set(`btn-${k}.svg`, pill(svg, k, L.buttons[k], pal)); return [k, L.buttons[k], href]; });
 
   /* the two papers share one slim row, half each */

@@ -26,8 +26,8 @@ const GL = {
   ins: `<path d="M0 -7l6 2v4c0 4-3 6-6 8-3-2-6-4-6-8v-4z"/>`,
   wait: `<path d="M-4 0h8"/>`,
 };
-const RIM = { ask: "#8de4e6", wait: "#8de4e6", ins: "#f7d67f", up: "#aee6c2" };
-const WALL = { dry: "#eef6f4", wet: "#f4a285", cov: "#f7d67f" };
+const RIM = { ask: "#2f6b52", wait: "#2f6b52", ins: "#c98a14", up: "#5d4f96" };
+const WALL = { dry: "#fffaf0", wet: "#e8835c", cov: "#f3c04f" };
 
 /* ---------- banner ---------- */
 const LOOP_S = 30;                       /* seconds for one pass: year 1 then year 2 */
@@ -113,9 +113,9 @@ export function bannerSvg(svg, L, { ex, tw, wrapW, lines }) {
 
   /* left: who */
   const chipW = Math.round(52 + tw(L.open, 11.4, 19));
-  const left = `<rect x="64" y="34" width="${chipW}" height="36" rx="18" fill="#aee6c2" fill-opacity=".1" stroke="#aee6c2" stroke-opacity=".45"/><circle cx="84" cy="52" r="5" fill="#aee6c2"/><text x="98" y="58.5" class="m" font-size="19" fill="#d5ece0">${ex(L.open)}</text>
-<text x="64" y="162" font-size="96" font-weight="600" letter-spacing="-3.4" fill="#ecf4f2">${ex(L.nameHead)}${L.nameTail ? `<tspan fill="#8de4e6">${ex(L.nameTail)}</tspan>` : ""}</text>
-${lines(L.lead, 64, 218, 40,'font-size="30" font-weight="500" letter-spacing="-.6" fill="#ecf4f2"')}`;
+  const left = `<rect x="64" y="34" width="${chipW}" height="36" rx="18" fill="#fffdf8" stroke="#2f6b52" stroke-opacity=".35"/><circle cx="84" cy="52" r="5" fill="#4f9a6a"/><text x="98" y="58.5" class="m" font-size="19" fill="#2f5a45">${ex(L.open)}</text>
+<text x="64" y="162" font-size="96" font-weight="600" letter-spacing="-3.4" fill="#2b342d">${ex(L.nameHead)}${L.nameTail ? `<tspan fill="#2f6b52">${ex(L.nameTail)}</tspan>` : ""}</text>
+${lines(L.lead, 64, 218, 40,'font-size="30" font-weight="500" letter-spacing="-.6" fill="#2b342d"')}`;
 
   /* right: where the loop is now */
   const X0 = 740, CW = 476, steps = L.loop.steps.map((s, i) => `${i + 1} ${s}`), ws = steps.map((s) => Math.round(32 + tw(s, 10.2, 18)));
@@ -123,34 +123,34 @@ ${lines(L.lead, 64, 218, 40,'font-size="30" font-weight="500" letter-spacing="-.
   let cx = X0;
   const rail = steps.map((s, i) => {
     const w = ws[i], t = `x="${w / 2}" y="25" text-anchor="middle" font-size="18" font-weight="600"`;
-    const g = `<g transform="translate(${cx} 112)"><rect width="${w}" height="38" rx="19" fill="none" stroke="#ecf4f2" stroke-opacity=".25"/><text ${t} fill="#b9cfce">${ex(s)}</text><g class="on p${i + 1}"><rect width="${w}" height="38" rx="19" fill="#8de4e6"/><text ${t} fill="#06282c">${ex(s)}</text></g></g>`;
+    const g = `<g transform="translate(${cx} 112)"><rect width="${w}" height="38" rx="19" fill="#fffdf8" fill-opacity=".7" stroke="#2b342d" stroke-opacity=".18"/><text ${t} fill="#525d53">${ex(s)}</text><g class="on p${i + 1}"><rect width="${w}" height="38" rx="19" fill="#2f6b52"/><text ${t} fill="#fffaf0">${ex(s)}</text></g></g>`;
     cx += w + gap; return g;
   }).join("");
-  const caps = L.loop.caps.map((c, i) => `<g class="cap p${i + 1}">${lines(even(wrapW, c, 43), X0, 196, 30, 'font-size="22" fill="#ecf4f2"')}</g>`).join("");
-  const years = [1, 2].map((k) => `<text class="yr y${k} m" x="${X0 + CW}" y="92" text-anchor="end" font-size="18" letter-spacing="1.5" fill="#ecf4f2">${ex(L.loop.year(k))}</text>`).join("");
-  const side = `<text x="${X0 + CW}" y="52" text-anchor="end" class="m" font-size="15" fill="#8fa9a8">${ex(L.loop.note)}</text>
-<text x="${X0}" y="92" class="m" font-size="18" letter-spacing="1.5" fill="#8de4e6">${ex(L.loop.head)}</text>${years}${rail}${caps}`;
+  const caps = L.loop.caps.map((c, i) => `<g class="cap p${i + 1}">${lines(even(wrapW, c, 43), X0, 196, 30, 'font-size="22" fill="#2b342d"')}</g>`).join("");
+  const years = [1, 2].map((k) => `<text class="yr y${k} m" x="${X0 + CW}" y="92" text-anchor="end" font-size="18" letter-spacing="1.5" fill="#2b342d">${ex(L.loop.year(k))}</text>`).join("");
+  const side = `<text x="${X0 + CW}" y="52" text-anchor="end" class="m" font-size="15" fill="#525d53">${ex(L.loop.note)}</text>
+<text x="${X0}" y="92" class="m" font-size="18" letter-spacing="1.5" fill="#2f6b52">${ex(L.loop.head)}</text>${years}${rail}${caps}`;
   keys.push(shown("p1", [P.ask]), shown("p2", [P.decide]), shown("p3", [P.flood1, P.flood2]), shown("p4", [P.next1, P.next2]), shown("y1", [[0, P.next1[0]]]), shown("y2", [[P.next1[0], 100]]));
   for (const k of ["p1", "p2", "p3", "p4", "y1", "y2"]) run(`.${k}`, k);
 
   /* legend, on the ground under the houses */
-  const LY = H - 22, lt = (x, s) => `<text x="${x}" y="${LY}" class="m" font-size="17" fill="#b9cfce">${ex(s)}</text>`;
+  const LY = H - 22, lt = (x, s) => `<text x="${x}" y="${LY}" class="m" font-size="17" fill="#17301f">${ex(s)}</text>`;
   let lx = 64, legend = "";
-  for (const k of ["dry", "wet", "cov"]) { legend += `<rect x="${lx}" y="${LY - 13}" width="14" height="14" rx="3" fill="${WALL[k]}"/>` + lt(lx + 22, L.loop.legend[k]); lx += 22 + tw(L.loop.legend[k], 10.2, 17) + 26; }
+  for (const k of ["dry", "wet", "cov"]) { legend += `<rect x="${lx}" y="${LY - 13}" width="14" height="14" rx="3" fill="${WALL[k]}" stroke="#17301f" stroke-opacity=".35"/>` + lt(lx + 22, L.loop.legend[k]); lx += 22 + tw(L.loop.legend[k], 10.2, 17) + 26; }
   lx += 12;
   for (const k of ["wait", "ins", "up"]) { legend += `<g class="lg" transform="translate(${lx + 11} ${LY - 6}) scale(.92)"><circle r="12" stroke="${RIM[k]}"/>${GL[k]}</g>` + lt(lx + 30, L.loop.legend[k]); lx += 30 + tw(L.loop.legend[k], 10.2, 17) + 26; }
 
   /* a staff gauge standing in the river: the water level is read against it */
-  const GX = 1190, gTicks = Array.from({ length: 7 }, (_, j) => `<path d="M${GX - 5} ${FLOOD - 14 + j * 18}h${j % 2 ? 6 : 10}" stroke="#ecf4f2" stroke-width="1.6" stroke-opacity="${j % 2 ? 0.55 : 0.9}"/>`).join("");
-  const gauge = `<rect x="${GX - 7}" y="${FLOOD - 30}" width="14" height="${GP[GP.length - 1][1] - FLOOD + 30}" rx="3" fill="#0c2228" stroke="#8de4e6" stroke-opacity=".6"/>${gTicks}`;
+  const GX = 1190, gTicks = Array.from({ length: 7 }, (_, j) => `<path d="M${GX - 5} ${FLOOD - 14 + j * 18}h${j % 2 ? 6 : 10}" stroke="#2b342d" stroke-width="1.6" stroke-opacity="${j % 2 ? 0.55 : 0.9}"/>`).join("");
+  const gauge = `<rect x="${GX - 7}" y="${FLOOD - 30}" width="14" height="${GP[GP.length - 1][1] - FLOOD + 30}" rx="3" fill="#fffdf8" stroke="#2f6b52" stroke-opacity=".6"/>${gTicks}`;
   const contours = Array.from({ length: 6 }, (_, j) => `<ellipse class="cn" cx="1010" cy="130" rx="${90 + j * 62}" ry="${44 + j * 32}" transform="rotate(-12 1010 130)"/>`).join("");
-  const body = `<defs><clipPath id="br"><rect width="${W}" height="${H}" rx="28"/></clipPath><pattern id="bd" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#ecf4f2" opacity=".09"/></pattern>
-<radialGradient id="bh" cx=".85" cy="0" r="1"><stop offset="0" stop-color="#14434c"/><stop offset=".7" stop-color="#081316"/></radialGradient>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11363d"/><stop offset="1" stop-color="#071417"/></linearGradient>
+  const body = `<defs><clipPath id="br"><rect width="${W}" height="${H}" rx="28"/></clipPath><pattern id="bd" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#2b342d" opacity=".07"/></pattern>
+<radialGradient id="bh" cx=".85" cy="0" r="1"><stop offset="0" stop-color="#d5e6d6"/><stop offset=".75" stop-color="#faf6ee"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9cb9f"/><stop offset="1" stop-color="#84b184"/></linearGradient>
 <clipPath id="bc"><path d="M0 0H${W}V${GP[GP.length - 1][1]}${gBack}Z"/></clipPath></defs>
 <g clip-path="url(#br)"><rect width="${W}" height="${H}" fill="url(#bh)"/><rect width="${W}" height="${H}" fill="url(#bd)"/>${contours}
 <path class="hill" d="M0 392C180 340 340 366 500 346S820 280 1020 330 1200 316 1280 304V${H}H0Z"/><path class="hill" d="M0 414C240 392 400 416 640 392S1040 380 1280 366V${H}H0Z"/>
-<rect class="dim" width="${W}" height="${H}" fill="#020608"/>
+<rect class="dim" width="${W}" height="${H}" fill="#54726d"/>
 ${water("bk")}<path d="${gTop}V${H}H0Z" fill="url(#bg)"/><path class="grl" d="${gTop}"/>
 ${gauge}
 ${legend}
@@ -161,12 +161,12 @@ ${dots.join("")}
 ${left}
 ${side}</g>`;
 
-  const base = `.hill{fill:#fff;opacity:.04}.cn{fill:none;stroke:#fff;opacity:.05}.grl{fill:none;stroke:#8de4e6;stroke-opacity:.55;stroke-width:1.5}
-.wave.bk{fill:#35b6c4}.wave.fr{fill:#8de4e6;opacity:.34}
-.stilt{fill:none;stroke:#cfe9e8;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:${LIFT};stroke-dashoffset:${LIFT}}
-.wall{fill:${WALL.dry}}.roof{fill:#8de4e6;stroke:#8de4e6;stroke-width:3.5;stroke-linejoin:round}.door{fill:#0c2228}.chim{fill:#5cc6cd}.shd{fill:#06282c;opacity:.13}.win{fill:#1d5f69}.bar{fill:none;stroke:#bdeef0;stroke-width:1.1}
-.ly circle,.lg circle{fill:#0c2228;stroke-width:1.5}.ly path,.ly rect,.lg path{fill:none;stroke:#ecf4f2;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.rain line{stroke:#8de4e6;stroke-width:1.4;stroke-linecap:round}.ring{fill:none;stroke-width:2}
+  const base = `.hill{fill:#8fb389;opacity:.26}.cn{fill:none;stroke:#2f6b52;opacity:.1}.grl{fill:none;stroke:#6d8f5c;stroke-opacity:.8;stroke-width:1.5}
+.wave.bk{fill:#6fb3a8}.wave.fr{fill:#7cc4b8;opacity:.5}
+.stilt{fill:none;stroke:#8b7550;stroke-width:3;stroke-linecap:round;stroke-dasharray:${LIFT};stroke-dashoffset:${LIFT}}
+.wall{fill:${WALL.dry}}.roof{fill:#3d7a60;stroke:#3d7a60;stroke-width:3.5;stroke-linejoin:round}.door{fill:#2b342d}.chim{fill:#b4532d}.shd{fill:#2b342d;opacity:.13}.win{fill:#7cb5a9}.bar{fill:none;stroke:#fffaf0;stroke-width:1.1}
+.ly circle,.lg circle{fill:#fffdf8;stroke-width:1.5}.ly path,.ly rect,.lg path{fill:none;stroke:#2b342d;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rain line{stroke:#4d9186;stroke-width:1.4;stroke-linecap:round}.ring{fill:none;stroke-width:2}
 .ly,.on,.cap,.yr,.rain,.dim,.ring,.dot{opacity:0}
 .wtr{transform:translateY(-${RISE}px)}.fin,.p3,.y2{opacity:1}.lifted .bd{transform:translateY(-${LIFT}px)}.lifted .stilt{stroke-dashoffset:0}${css.join("")}`;
   return svg(W, H, body, L.bannerAlt, `${base}\n@media (prefers-reduced-motion:no-preference){${motion.join("")}}\n${keys.join("")}`);
@@ -174,7 +174,7 @@ ${side}</g>`;
 
 /* ---------- research-direction tiles ---------- */
 const TW_ = 405, TG = 12, PADX = 28, FIGW = TW_ - 2 * PADX, FIGH = 116;
-const badge = (x, y, k, r = 15) => `<g transform="translate(${x} ${y}) scale(${r / 12})"><circle r="12" fill="#0c2228" stroke="${RIM[k]}" stroke-width="1.5"/><g fill="none" stroke="#ecf4f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${GL[k]}</g></g>`;
+const badge = (x, y, k, r = 15) => `<g transform="translate(${x} ${y}) scale(${r / 12})"><circle r="12" fill="#fffdf8" stroke="${RIM[k]}" stroke-width="1.5"/><g fill="none" stroke="#2b342d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${GL[k]}</g></g>`;
 /* each figure is drawn in a FIGW x FIGH box; `fl` lines carry dashes that move along the line */
 const FIGS = {
   /* survey items -> latent factors -> the choices people report */
