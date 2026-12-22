@@ -5,8 +5,10 @@
 
 <p>
 <a href="https://wenyuchiou.github.io"><img src="assets/profile/en/btn-website.svg" height="40" alt="Website"></a>
-<a href="https://scholar.google.com/citations?user=vSQ3zT4AAAAJ&amp;hl=en"><img src="assets/profile/en/btn-scholar.svg" height="40" alt="Google Scholar"></a>
 <a href="https://www.linkedin.com/in/wenyu-chiou"><img src="assets/profile/en/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="https://scholar.google.com/citations?user=vSQ3zT4AAAAJ&amp;hl=en"><img src="assets/profile/en/btn-scholar.svg" height="40" alt="Google Scholar"></a>
+<a href="https://orcid.org/0009-0005-8006-1288"><img src="assets/profile/en/btn-orcid.svg" height="40" alt="ORCID"></a>
+<a href="https://www.threads.com/@wenyu_chiou"><img src="assets/profile/en/btn-threads.svg" height="40" alt="Threads"></a><br>
 <a href="mailto:wec324@lehigh.edu"><img src="assets/profile/en/btn-mail.svg" height="40" alt="Email"></a>
 <a href="https://wenyuchiou.github.io/assets/Wenyu_Chiou_Academic_CV_EN.pdf"><img src="assets/profile/en/btn-cv.svg" height="40" alt="CV"></a>
 <a href="https://buymeacoffee.com/wenyuchiou"><img src="assets/profile/en/btn-coffee.svg" height="40" alt="Buy me a coffee"></a>
@@ -47,4 +49,4 @@
 
 <a href="https://wenyuchiou.github.io/#act5"><img src="https://raw.githubusercontent.com/WenyuChiou/wenyuchiou.github.io/standalone-portfolio/assets/commit-maps/activity-snake.svg" width="100%" alt="The past year of commits as a grid with one square per day, and a snake that eats the squares from the quietest day to the busiest."></a>
 
-<sub>Public repositories only. Numbers as of 2026-12-22, refreshed daily. · <a href="https://www.threads.com/@wenyu_chiou">Threads</a></sub>
+<sub>Public repositories only. Numbers as of 2026-12-22, refreshed daily.</sub>

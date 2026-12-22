@@ -83,6 +83,7 @@ export const content = {
   scholarUser: "vSQ3zT4AAAAJ",
   coffee: "https://buymeacoffee.com/wenyuchiou",
   threads: "https://www.threads.com/@wenyu_chiou",
+  orcid: "https://orcid.org/0009-0005-8006-1288",
 
   /* the eight repositories of mine that get a tile; the order here only breaks ties, tile size follows stars */
   own: [
@@ -129,7 +130,7 @@ export const content = {
       bannerAlt: `Wenyu Chiou. I study how people decide under flood risk, using surveys, simulation and LLM agents. ${LOOP.en.alt}`,
       loop: LOOP.en, bio: BIO.en, fig: FIG.en, research: `${SITE}/research/`,
       topics: TOPICS.map((t) => ({ title: t.en, q: t.enQ, how: t.enHow, alt: `${t.en}. ${t.enQ} ${t.enHow}` })),
-      buttons: { website: "Website", scholar: "Google Scholar", linkedin: "LinkedIn", mail: "Email", cv: "CV", coffee: "Buy me a coffee" },
+      buttons: { website: "Website", scholar: "Google Scholar", linkedin: "LinkedIn", threads: "Threads", orcid: "ORCID", mail: "Email", cv: "CV", coffee: "Buy me a coffee" },
       h: { research: "Research and code", projects: "Open-source tools", merged: "Merged into other people’s projects", activity: "Activity" },
       studies: studies.map(({ href, en, enText }) => ({ href, name: en, text: enText })),
       wrr: { chip: WRR.enChip, q: WRR.enQ, alt: `${WRR.enChip}. ${WRR.enQ}` },
@@ -141,7 +142,6 @@ export const content = {
       activityDam: "The past year of commits drawn as rain that fills a reservoir behind a dam, month by month.",
       activitySnake: "The past year of commits as a grid with one square per day, and a snake that eats the squares from the quietest day to the busiest.",
       footer: (asOf) => `Public repositories only. Numbers as of ${asOf}, refreshed daily.`,
-      threads: "Threads",
     },
     "zh-TW": {
       dir: "zh-TW", readme: "README.zh-TW.md", lang: "繁體中文", switchTo: "README.md",
@@ -157,7 +157,7 @@ export const content = {
       topics: TOPICS.map((t) => { const qLines = t.zhQ.split("|"), howLines = t.zhHow.split("|"), q = qLines.join(""), how = howLines.join(""); return { title: t.zh, q, how, qLines, howLines, alt: `${t.zh}。${q}${how}` }; }),
       /* Labels that are names stay as they are (LinkedIn, Google Scholar, Email, CV), as on the website's zh page.
          The coffee label is the one the earlier zh README showed next to its coffee badge. */
-      buttons: { website: "網站", scholar: "Google Scholar", linkedin: "LinkedIn", mail: "Email", cv: "CV", coffee: "支持我的開源專案" },
+      buttons: { website: "網站", scholar: "Google Scholar", linkedin: "LinkedIn", threads: "Threads", orcid: "ORCID", mail: "Email", cv: "CV", coffee: "支持我的開源專案" },
       h: { research: "研究與程式碼", projects: "開源工具", merged: "合併進別人專案的 PR", activity: "動態" },
       studies: studies.map(({ href, zh, zhText }) => ({ href, name: zh, text: zhText })),
       wrr: { chip: WRR.zhChip, q: WRR.zhQ.split("|").join(""), qLines: WRR.zhQ.split("|"), alt: `${WRR.zhChip}。${WRR.zhQ.split("|").join("")}` },
@@ -169,7 +169,6 @@ export const content = {
       activityDam: "過去一年的 commit 畫成雨水，逐月注入水壩後方的水庫。",
       activitySnake: "過去一年的 commit 排成每日一格，貪吃蛇從最少的那天吃到最多的那天。",
       footer: (asOf) => `只算公開專案 · ${asOf} 的數字，每天更新`,
-      threads: "Threads",
     },
   },
 };

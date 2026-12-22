@@ -5,8 +5,10 @@
 
 <p>
 <a href="https://wenyuchiou.github.io/zh/"><img src="assets/profile/zh-TW/btn-website.svg" height="40" alt="網站"></a>
-<a href="https://scholar.google.com/citations?user=vSQ3zT4AAAAJ&amp;hl=zh-TW"><img src="assets/profile/zh-TW/btn-scholar.svg" height="40" alt="Google Scholar"></a>
 <a href="https://www.linkedin.com/in/wenyu-chiou"><img src="assets/profile/zh-TW/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="https://scholar.google.com/citations?user=vSQ3zT4AAAAJ&amp;hl=zh-TW"><img src="assets/profile/zh-TW/btn-scholar.svg" height="40" alt="Google Scholar"></a>
+<a href="https://orcid.org/0009-0005-8006-1288"><img src="assets/profile/zh-TW/btn-orcid.svg" height="40" alt="ORCID"></a>
+<a href="https://www.threads.com/@wenyu_chiou"><img src="assets/profile/zh-TW/btn-threads.svg" height="40" alt="Threads"></a><br>
 <a href="mailto:wec324@lehigh.edu"><img src="assets/profile/zh-TW/btn-mail.svg" height="40" alt="Email"></a>
 <a href="https://wenyuchiou.github.io/assets/Wenyu_Chiou_Academic_CV_zh-TW.pdf"><img src="assets/profile/zh-TW/btn-cv.svg" height="40" alt="CV"></a>
 <a href="https://buymeacoffee.com/wenyuchiou"><img src="assets/profile/zh-TW/btn-coffee.svg" height="40" alt="支持我的開源專案"></a>
@@ -47,4 +49,4 @@
 
 <a href="https://wenyuchiou.github.io/zh/#act5"><img src="https://raw.githubusercontent.com/WenyuChiou/wenyuchiou.github.io/standalone-portfolio/assets/commit-maps/activity-snake.svg" width="100%" alt="過去一年的 commit 排成每日一格，貪吃蛇從最少的那天吃到最多的那天。"></a>
 
-<sub>只算公開專案 · 2026-12-22 的數字，每天更新 · <a href="https://www.threads.com/@wenyu_chiou">Threads</a></sub>
+<sub>只算公開專案 · 2026-12-22 的數字，每天更新</sub>

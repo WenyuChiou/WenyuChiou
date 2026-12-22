@@ -108,7 +108,7 @@ export function bannerSvg(svg, L, { ex, tw, wrapW, lines }) {
       const now = h.wet.find(([year]) => year === 2);
       if (now) css.push(`.w${i}{fill:${WALL[now[1]]}}`);
     }
-    return `<g class="hs${lifted ? " lifted" : ""}" transform="translate(${h.x} ${h.g}) scale(${S})"><path class="stilt s${i}" d="M-12 0V-${LIFT}M12 0V-${LIFT}"/><g class="bd b${i}"><rect class="wall w${i}" x="-17" y="-26" width="34" height="26" rx="3"/><path class="roof" d="M-23 -24L0 -45 23 -24Z"/><rect class="door" x="-4" y="-13" width="8" height="13" rx="1.5"/><g transform="translate(0 -66)">${layers.join("")}</g></g></g>`;
+    return `<g class="hs${lifted ? " lifted" : ""}" transform="translate(${h.x} ${h.g}) scale(${S})"><path class="stilt s${i}" d="M-12 0V-${LIFT}M12 0V-${LIFT}"/><g class="bd b${i}"><rect class="chim" x="8.5" y="-43" width="6" height="14" rx="1.5"/><rect class="wall w${i}" x="-17" y="-26" width="34" height="26" rx="2.5"/><path class="shd" d="M7 -26H17V-2.5A2.5 2.5 0 0 1 14.5 0H7ZM-17 -25H17V-21H-17Z"/><path class="roof" d="M-20.5 -25.5L0 -43.5 20.5 -25.5Z"/><path class="shd" d="M0 -43.5L20.5 -25.5H7Z"/><path class="door" d="M-12 0V-11.5A4.5 4.5 0 0 1 -3 -11.5V0Z"/><rect class="win" x="2.5" y="-17" width="9.5" height="9.5" rx="1.8"/><path class="bar" d="M7.25 -17V-7.5M2.5 -12.25H12"/><g transform="translate(0 -66)">${layers.join("")}</g></g></g>`;
   }).join("");
 
   /* left: who */
@@ -164,7 +164,7 @@ ${side}</g>`;
   const base = `.hill{fill:#fff;opacity:.04}.cn{fill:none;stroke:#fff;opacity:.05}.grl{fill:none;stroke:#8de4e6;stroke-opacity:.55;stroke-width:1.5}
 .wave.bk{fill:#35b6c4}.wave.fr{fill:#8de4e6;opacity:.34}
 .stilt{fill:none;stroke:#cfe9e8;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:${LIFT};stroke-dashoffset:${LIFT}}
-.wall{fill:${WALL.dry}}.roof{fill:#8de4e6}.door{fill:#0c2228}
+.wall{fill:${WALL.dry}}.roof{fill:#8de4e6;stroke:#8de4e6;stroke-width:3.5;stroke-linejoin:round}.door{fill:#0c2228}.chim{fill:#5cc6cd}.shd{fill:#06282c;opacity:.13}.win{fill:#1d5f69}.bar{fill:none;stroke:#bdeef0;stroke-width:1.1}
 .ly circle,.lg circle{fill:#0c2228;stroke-width:1.5}.ly path,.ly rect,.lg path{fill:none;stroke:#ecf4f2;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .rain line{stroke:#8de4e6;stroke-width:1.4;stroke-linecap:round}.ring{fill:none;stroke-width:2}
 .ly,.on,.cap,.yr,.rain,.dim,.ring,.dot{opacity:0}

@@ -79,7 +79,7 @@ const layout = (items, rows, total) => {
 
 /* ---------- icons (48 box, stroke = currentColor) ---------- */
 const IC = {
-  robot: `<rect x="10" y="15" width="28" height="22" rx="7"/><path d="M24 15V9M10 23H6v7h4M38 23h4v7h-4M19 31h10"/><circle cx="24" cy="7" r="2"/><circle cx="18.5" cy="24.5" r="2.4" class="fillc"/><circle cx="29.5" cy="24.5" r="2.4" class="fillc"/>`,
+  robot: `<path d="M24 13V9.5M5 23v7M43 23v7"/><circle cx="24" cy="6" r="3" class="fillc"/><rect x="9.5" y="13" width="29" height="26" rx="9.5"/><path class="fillc" fill-rule="evenodd" d="M19 19h10a7 7 0 0 1 0 14H19a7 7 0 0 1 0-14zM19.5 23.4a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2zM28.5 23.4a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2z"/>`,
   env: `<path d="M9 25 24 11l15 14M14 21v12M34 21v12M21 33v-7h6v7"/><path d="M3 38c4-3 6.500-3 10.500 0s6.500 3 10.500 0 6.500-3 10.500 0 6.500 3 10.500 0M3 44c4-3 6.500-3 10.500 0s6.500 3 10.500 0 6.500-3 10.500 0 6.500 3 10.500 0"/>`,
   person: `<circle cx="24" cy="15" r="7.500"/><path d="M9 42c0-9.500 6.500-14 15-14s15 4.500 15 14"/>`,
   board: `<rect x="5" y="8" width="38" height="28" rx="4"/><path d="M18 8v28M30 8v28M9 15h5M9 21h5M22 15h4M34 15h5M34 21h5M34 27h5M17 42h14"/>`,
@@ -92,6 +92,9 @@ const IC = {
 const BRP = {
   linkedin: "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z",
   scholar: "M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z",
+  /* Simple Icons, CC0 */
+  threads: "M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z",
+  orcid: "M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z",
 };
 const bi = (k, z) => `<svg class="ic" viewBox="0 0 24 24" width="${z}" height="${z}" style="fill:currentColor;stroke:none" aria-hidden="true"><path d="${BRP[k]}"/></svg>`;
 const nest = (k, x, y, z, col) => bi(k, z).replace("<svg ", `<svg x="${x}" y="${y}" color="${col}" `).replace('class="ic"', "").replace(/style="[^"]*"/, `fill="${col}"`);
@@ -202,8 +205,10 @@ const prTiles = (svg, L, groups) => {
 
 /* ---------- buttons, research tiles (the banner and the research-direction tiles are in profile-figures.mjs) ---------- */
 
+/* Label width at 16px semibold, letter by letter, so every button ends with the same space on the right. */
+const pillW = (s) => [...s].reduce((k, ch) => k + (CJK.test(ch) ? 16 : /[ilIj.,']/.test(ch) ? 4.6 : /[ frt]/.test(ch) ? 5.8 : /[mwMW]/.test(ch) ? 14.2 : /[A-Z]/.test(ch) ? 11.4 : 9.5), 0);
 const pill = (svg, k, label, pal) => {
-  const [bg, fg] = PAL[pal], W = Math.round(62 + tw(label, 9.6, 16.5));
+  const [bg, fg] = PAL[pal], W = Math.round(66 + pillW(label));
   const icon = k === "website" ? gi("env", 16, 11, 24, fg) : k === "mail" ? gi("mail", 16, 11, 24, fg) : k === "cv" ? gi("paper", 16, 11, 24, fg) : k === "coffee" ? gi("coffee", 16, 11, 24, fg) : nest(k, 18, 13, 20, fg);
   return svg(W, 46, `<rect width="${W}" height="46" rx="23" fill="${bg}"/>${icon}<text x="48" y="29" font-size="16" font-weight="600" fill="${fg}">${ex(label)}</text>`, label);
 };
@@ -227,7 +232,7 @@ function buildLocale(data, content, L) {
   const topicRow = topicTiles(svg, L, content.topics, kit);
   topicRow.forEach((t) => files.set(t.file, t.svg));
   const scholar = `https://scholar.google.com/citations?user=${content.scholarUser}&hl=${L.scholarHl}`;
-  const pills = [["website", "aqua", L.home], ["scholar", "sand", scholar], ["linkedin", "iris", content.linkedin], ["mail", "sun", content.mail], ["cv", "moss", L.cv], ["coffee", "deep", content.coffee]];
+  const pills = [["website", "aqua", L.home], ["linkedin", "iris", content.linkedin], ["scholar", "sand", scholar], ["orcid", "moss", content.orcid], ["threads", "ink", content.threads], ["mail", "sun", content.mail], ["cv", "sand", L.cv], ["coffee", "deep", content.coffee]];
   const pillOut = pills.map(([k, pal, href]) => { files.set(`btn-${k}.svg`, pill(svg, k, L.buttons[k], pal)); return [k, L.buttons[k], href]; });
 
   /* the two papers share one slim row, half each */
@@ -251,7 +256,7 @@ ${switchLine}
 <a href="${exAttr(L.home)}"><img src="${p}banner.svg" width="100%" alt="${exAttr(L.bannerAlt)}"></a>
 
 <p>
-${pillOut.map(([k, label, href]) => `<a href="${exAttr(href)}"><img src="${p}btn-${k}.svg" height="40" alt="${exAttr(label)}"></a>`).join("\n")}
+${pillOut.map(([k, label, href]) => `<a href="${exAttr(href)}"><img src="${p}btn-${k}.svg" height="40" alt="${exAttr(label)}"></a>${k === "threads" ? "<br>" : ""}`).join("\n")}
 </p>
 
 <p>${ex(L.bio)}</p>
@@ -283,7 +288,7 @@ ${rowHtml(prRows, p, (t) => (t.g.k === 1 && t.g.pr ? t.g.pr : t.g.list))}
 
 <a href="${exAttr(L.actHref)}"><img src="${content.activity}activity-snake.svg" width="100%" alt="${exAttr(L.activitySnake)}"></a>
 
-<sub>${ex(L.footer(data.asOf))} · <a href="${content.threads}">${ex(L.threads)}</a></sub>
+<sub>${ex(L.footer(data.asOf))}</sub>
 `;
   return { files: [...files].map(([f, s]) => [prefix + f, s]), readme: [L.readme, readme] };
 }

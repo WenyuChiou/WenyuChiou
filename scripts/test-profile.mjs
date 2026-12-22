@@ -90,7 +90,8 @@ ok("SVGs have a title, no script, no foreignObject, no external reference");
   assert.ok(zh.includes("hl=zh-TW") && en.includes("hl=en"));
   assert.ok(en.includes("standalone-portfolio/assets/commit-maps/activity-dam.svg") && en.includes("standalone-portfolio/assets/commit-maps/activity-snake.svg"));
   assert.ok(en.includes("https://wenyuchiou.github.io/#act5") && zh.includes("https://wenyuchiou.github.io/zh/#act5"));
-  assert.ok(en.includes("https://www.threads.com/@wenyu_chiou") && zh.includes("https://www.threads.com/@wenyu_chiou"));
+  for (const url of ["https://www.linkedin.com/in/wenyu-chiou", "https://scholar.google.com/citations?user=vSQ3zT4AAAAJ", "https://orcid.org/0009-0005-8006-1288", "https://www.threads.com/@wenyu_chiou"])
+    assert.ok(en.includes(url) && zh.includes(url), url);
 }
 ok("EN and zh READMEs have the same images and links in the same order");
 
