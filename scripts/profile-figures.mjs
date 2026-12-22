@@ -218,7 +218,7 @@ export function topicTiles(svg, L, topics, { ex, wrapW, lines, PAL, gi }) {
     const tl = even(wrapW, loc.title, Math.floor(FIGW / 17.9)), ql = loc.qLines || even(wrapW, loc.q, Math.floor(FIGW / 11.2)), hl = loc.howLines || even(wrapW, loc.how, Math.floor(FIGW / 9.9));
     const textH = tl.length * 36 + 4 + ql.length * 29 + 8 + hl.length * 26, h = 76 + FIGH + 30 + textH + 18;
     const draw = (Ht) => {
-      const slack = Ht - h; let y = 76 + FIGH + 30 + slack + 28, b = "";
+      let y = 76 + FIGH + 30 + 28, b = "";   /* the text starts at the same height in every tile */
       b += lines(tl, PADX, y, 36, `font-size="30" font-weight="600" letter-spacing="-.8" fill="${fg}"`); y += tl.length * 36 + 4;
       b += lines(ql, PADX, y - 6, 29, `font-size="21" font-weight="500" fill="${fg}"`); y += ql.length * 29 + 8;
       b += lines(hl, PADX, y - 8, 26, `font-size="18.5" fill="${mu}"`);
@@ -226,7 +226,7 @@ export function topicTiles(svg, L, topics, { ex, wrapW, lines, PAL, gi }) {
       /* the line that joins the tiles: it enters from the left edge, passes the number, and leaves on the right */
       const line = `<path class="fl" d="M${x0} 40H${last ? TW_ - 34 : TW_}" stroke="${fg}" stroke-opacity=".6"/>` + (last ? `<path d="M-9 -5L0 0-9 5" transform="translate(${TW_ - 30} 40)" fill="none" stroke="${fg}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` : `<path class="fl" d="M${TW_} 40H${Wt}" stroke="#8b949e"/>`);
       const num = `<circle cx="46" cy="40" r="18" fill="${fg}"/><text x="46" y="46" text-anchor="middle" class="m" font-size="16" font-weight="600" fill="${bg}">${String(i + 1).padStart(2, "0")}</text>`;
-      return svg(Wt, Ht, `<rect width="${TW_}" height="${Ht}" rx="28" fill="${bg}"/>${line}${num}<g transform="translate(${PADX} ${76 + slack / 2})">${FIGS[t.key](fg, mu, fig, gi)}</g>${b}`, loc.alt, TILE_CSS);
+      return svg(Wt, Ht, `<rect width="${TW_}" height="${Ht}" rx="28" fill="${bg}"/>${line}${num}<g transform="translate(${PADX} 76)">${FIGS[t.key](fg, mu, fig, gi)}</g>${b}`, loc.alt, TILE_CSS);
     };
     return { t, h, draw, loc };
   });

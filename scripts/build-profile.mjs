@@ -135,7 +135,17 @@ export function validate(data, content = defaultContent) {
 
 /* ---------- repo tiles: area and colour follow stars ---------- */
 const repoTiles = (svg, L, list, forksOf) => {
-  const lay = layout(list, [1, 2, 99], 720), FULL = 1240, G = 8;
+  const lay = layout(list, [1, 2, 99], 720), FULL = 1240, G = 8, pad = 18;
+  /* The small tiles are drawn a little closer to equal widths, and their row is as tall as its longest text,
+     so every project keeps its one-line description. */
+  const plain = lay.rows[2];
+  if (plain) {
+    plain.items.forEach((x) => { x.share = (x.share + 1 / plain.items.length) / 2; });
+    plain.h = Math.max(plain.h, ...plain.items.map((x) => {
+      const w = Math.round(x.share * FULL) - G, name = nameLines(x.r, Math.floor((w - 2 * pad) / 10.37)).length, text = wrapW(x.d, Math.floor((w - 2 * pad) / 8.5)).length;
+      return pad + 24 + (name - 1) * 23 + 20 + text * 22 + Math.round(22 + x.u * 16) + 10 + pad + G;
+    }));
+  }
   return lay.rows.map((row) => row.items.map((x, xi) => {
     const W = Math.round(x.share * FULL), H = row.h, w = W - (xi === row.items.length - 1 ? 0 : G), h = H - G, [bg, fg, soft] = starTone(x.v, lay.max), big = row.items.length === 1;
     let b = `<rect width="${w}" height="${h}" rx="${big ? 30 : 22}" fill="${bg}"/>`;
@@ -149,7 +159,7 @@ const repoTiles = (svg, L, list, forksOf) => {
       }
       b += `<text x="30" y="${h - 36}" fill="${fg}"><tspan font-size="132" font-weight="600" letter-spacing="-5">${n(x.v)}</tspan><tspan dx="20" class="m" font-size="20">★ · ${ex(L.forks(n(forksOf(x.r))))}</tspan></text>`;
     } else {
-      const pad = 18, ic = w >= 400, x0 = pad + (ic ? 54 : 0), fsN = 17, cwN = fsN * 0.61, fsS = Math.round(22 + x.u * 16), sw = String(n(x.v)).length * fsS * 0.6 + 26;
+      const ic = w >= 400, x0 = pad + (ic ? 54 : 0), fsN = 17, cwN = fsN * 0.61, fsS = Math.round(22 + x.u * 16), sw = String(n(x.v)).length * fsS * 0.6 + 26;
       let top = true, room = w - x0 - pad - sw - 10, nl = nameLines(x.r, Math.floor(room / cwN));
       if (nl.length > 1) { top = false; nl = nameLines(x.r, Math.floor((w - x0 - pad) / cwN)); }
       if (ic) b += `<rect x="${pad}" y="${pad - 2}" width="42" height="42" rx="12" fill="${fg}" fill-opacity=".1"/>${gi(x.ic, pad + 9, pad + 7, 24, fg)}`;
@@ -174,7 +184,7 @@ const prTiles = (svg, L, groups) => {
       let nl = nameLines(g.repo, Math.floor((w - 2 * pad - sw - 12) / cwN)), below = false;
       if (nl.length > 1) { nl = nameLines(g.repo, Math.floor((w - 2 * pad) / cwN)); below = true; }
       const dl = wrapW(g.did, Math.floor((w - 2 * pad) / (fsD * 0.5))), nb = pad + fsN + (nl.length - 1) * (fsN + 6) + (below ? 26 : 0);
-      return { x, g, W, w, k, fs, star, nl, below, dl, nb, need: nb + 14 + fs * 0.76 + 14 + fsD + (dl.length - 1) * lh + pad + G };
+      return { x, g, W, w, k, fs, star, nl, below, dl, nb, need: nb + (below ? 24 : 14) + fs * 0.76 + 14 + fsD + (dl.length - 1) * lh + pad + G };
     });
     const H = Math.max(row.h, Math.ceil(Math.max(...plan.map((t) => t.need)))), h = H - G;
     return plan.map((t) => {
@@ -268,7 +278,9 @@ ${rowHtml(prRows, p, (t) => (t.g.k === 1 && t.g.pr ? t.g.pr : t.g.list))}
 </p>
 
 <h3>${ex(L.h.activity)}</h3>
+
 <a href="${exAttr(L.actHref)}"><img src="${content.activity}activity-dam.svg" width="100%" alt="${exAttr(L.activityDam)}"></a>
+
 <a href="${exAttr(L.actHref)}"><img src="${content.activity}activity-snake.svg" width="100%" alt="${exAttr(L.activitySnake)}"></a>
 
 <sub>${ex(L.footer(data.asOf))} · <a href="${content.threads}">${ex(L.threads)}</a></sub>
