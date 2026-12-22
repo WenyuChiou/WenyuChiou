@@ -2107,18 +2107,24 @@
       "ai_commits": 0,
       "counts": [],
       "date": "2026-12-21",
-      "total_commits": 1
+      "total_commits": 38
+    },
+    {
+      "ai_commits": 0,
+      "counts": [],
+      "date": "2026-12-22",
+      "total_commits": 3
     }
   ],
   "evidence_records": {
     "declared": 1442,
     "imported": 0,
     "inferred": 0,
-    "total_records": 3316,
-    "unknown": 1874,
+    "total_records": 3356,
+    "unknown": 1914,
     "verified": 0
   },
-  "generated_on": "2026-12-21",
+  "generated_on": "2026-12-22",
   "model_count": 2,
   "models": [
     {
@@ -2150,7 +2156,7 @@
   },
   "privacy": {
     "anonymous_aggregate_commits": 0,
-    "explicitly_publishable_commits": 3268,
+    "explicitly_publishable_commits": 3308,
     "includes_anonymous_aggregate": false
   },
   "provider_count": 3,
@@ -2182,8 +2188,8 @@
     "active_ai_days": 127,
     "ai_actor_presences": 1442,
     "ai_attributed_commits": 1394,
-    "commits_scanned": 3268,
+    "commits_scanned": 3308,
     "human_declared_commits": 0,
-    "unknown_commits": 1874
+    "unknown_commits": 1914
   }
 }
