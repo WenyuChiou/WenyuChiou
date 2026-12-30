@@ -31,8 +31,8 @@
 
 <h3>Open-source tools</h3>
 <p>
-<a href="https://github.com/WenyuChiou/awesome-agentic-ai-zh"><img src="assets/profile/en/repo-awesome-agentic-ai-zh.svg" width="100%" alt="awesome-agentic-ai-zh: A learning map for agentic AI that I write and maintain in three languages. 9,380 stars."></a>
-<a href="https://github.com/WenyuChiou/academic-writing-skills"><img src="assets/profile/en/repo-academic-writing-skills.svg" width="51.56%" alt="academic-writing-skills: Evidence-locked paper writing, 4-pass review &amp; .docx/.tex checks (Claude, Codex, OpenClaw, Muse, Droid). 875 stars."></a><a href="https://github.com/WenyuChiou/ai-research-skills"><img src="assets/profile/en/repo-ai-research-skills.svg" width="48.43%" alt="ai-research-skills: A catalog of skills for research workflows. 772 stars."></a>
+<a href="https://github.com/WenyuChiou/awesome-agentic-ai-zh"><img src="assets/profile/en/repo-awesome-agentic-ai-zh.svg" width="100%" alt="awesome-agentic-ai-zh: A learning map for agentic AI that I write and maintain in three languages. 9,428 stars."></a>
+<a href="https://github.com/WenyuChiou/academic-writing-skills"><img src="assets/profile/en/repo-academic-writing-skills.svg" width="51.65%" alt="academic-writing-skills: Evidence-locked paper writing, 4-pass review &amp; .docx/.tex checks (Claude, Codex, OpenClaw, Muse, Droid). 885 stars."></a><a href="https://github.com/WenyuChiou/ai-research-skills"><img src="assets/profile/en/repo-ai-research-skills.svg" width="48.34%" alt="ai-research-skills: A catalog of skills for research workflows. 775 stars."></a>
 <a href="https://github.com/WenyuChiou/zotero-skills"><img src="assets/profile/en/repo-zotero-skills.svg" width="21.33%" alt="zotero-skills: Manage Zotero references by script. 84 stars."></a><a href="https://github.com/WenyuChiou/research-hub"><img src="assets/profile/en/repo-research-hub.svg" width="20.92%" alt="research-hub: Zotero, Obsidian and NotebookLM in one workspace. 78 stars."></a><a href="https://github.com/WenyuChiou/agent-board"><img src="assets/profile/en/repo-agent-board.svg" width="20.19%" alt="agent-board: One board that shows what every agent is doing. 68 stars."></a><a href="https://github.com/WenyuChiou/codex-delegate"><img src="assets/profile/en/repo-codex-delegate.svg" width="19.81%" alt="codex-delegate: Hand coding work to Codex CLI and get a checked result back. 63 stars."></a><a href="https://github.com/WenyuChiou/agent-collab-skills"><img src="assets/profile/en/repo-agent-collab-skills.svg" width="17.72%" alt="agent-collab-skills: Split, merge and accept multi-agent work. 39 stars."></a>
 </p>
 
@@ -49,4 +49,4 @@
 
 <a href="https://wenyuchiou.github.io/#act5"><img src="https://raw.githubusercontent.com/WenyuChiou/wenyuchiou.github.io/standalone-portfolio/assets/commit-maps/activity-snake.svg" width="100%" alt="The past year of commits as a grid with one square per day, and a snake that eats the squares from the quietest day to the busiest."></a>
 
-<sub>Public repositories only. Numbers as of 2026-12-29, refreshed daily.</sub>
+<sub>Public repositories only. Numbers as of 2026-12-30, refreshed daily.</sub>
