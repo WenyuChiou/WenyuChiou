@@ -20,6 +20,7 @@
 <ul>
 <li><a href="https://github.com/ethanyang28/LLM_ABM_Flood"><b>Flood decisions in a simulated city</b></a> · In our published study, households modeled with AI adopted flood protection more gradually than those following fixed rules.</li>
 <li><a href="https://github.com/WenyuChiou/FLOODABM"><b>FLOODABM</b></a> · I used 937 survey responses to model flood losses for 52,141 households in New Jersey.</li>
+<li><a href="https://github.com/WenyuChiou/typ-longitudinal-llm-reproduction"><b>Symptom changes in a long-term survey</b></a> · Our <a href="https://doi.org/10.31234/tw682">PsyArXiv preprint</a> finds that two language models missed more than half of the times young people in Taiwan reported worse symptoms than usual.</li>
 <li><a href="https://github.com/WenyuChiou/household-spending-aging"><b>U.S. household spending</b></a> · Our preprint asks how an aging population could change what households spend and how gasoline prices affect the result.</li>
 </ul>
 <p>

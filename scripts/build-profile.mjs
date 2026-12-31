@@ -263,7 +263,7 @@ ${pillOut.map(([k, label, href]) => `<a href="${exAttr(href)}"><img src="${p}btn
 
 <h3>${ex(L.h.research)}</h3>
 <ul>
-${L.studies.map(({ href, name, text }) => `<li><a href="${exAttr(href)}"><b>${ex(name)}</b></a> · ${ex(text)}</li>`).join("\n")}
+${L.studies.map(({ href, name, text, paper }) => `<li><a href="${exAttr(href)}"><b>${ex(name)}</b></a> · ${ex(text).replace("{paper}", () => `<a href="${exAttr(paper.href)}">${ex(paper.name)}</a>`)}</li>`).join("\n")}
 </ul>
 <p>
 ${topicRow.map((t) => `<a href="${exAttr(`${L.research}#observatory-stage-${t.stage}`)}"><img src="${p}${t.file}" width="${Math.floor(t.share * 10000) / 100}%" alt="${exAttr(t.alt)}"></a>`).join("")}

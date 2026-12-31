@@ -43,7 +43,8 @@ const FIG = {
   en: { human: "human", llm: "LLM", decision: "decision", feedback: "damage · payout" },
   zh: { human: "人類", llm: "LLM", decision: "決策", feedback: "損失 · 理賠" },
 };
-/* Readable without loading the SVGs. Link each study to its own implementation. */
+/* Readable without loading the SVGs. Link each study to its own implementation.
+   A study with a paper to open names it in the text as {paper}. */
 const studies = [
   { href: "https://github.com/ethanyang28/LLM_ABM_Flood", en: "Flood decisions in a simulated city", zh: "模擬城市的防洪決策",
     enText: "In our published study, households modeled with AI adopted flood protection more gradually than those following fixed rules.",
@@ -51,6 +52,10 @@ const studies = [
   { href: "https://github.com/WenyuChiou/FLOODABM", en: "FLOODABM", zh: "FLOODABM",
     enText: "I used 937 survey responses to model flood losses for 52,141 households in New Jersey.",
     zhText: "我用 937 份問卷建立模型，模擬紐澤西州 52,141 戶的洪災損失。" },
+  { href: "https://github.com/WenyuChiou/typ-longitudinal-llm-reproduction", en: "Symptom changes in a long-term survey", zh: "長期調查中的症狀變化",
+    paper: { href: "https://doi.org/10.31234/tw682", en: "PsyArXiv preprint", zh: "PsyArXiv 預印本" },
+    enText: "Our {paper} finds that two language models missed more than half of the times young people in Taiwan reported worse symptoms than usual.",
+    zhText: "我們的 {paper}發現，臺灣年輕人回報症狀比平常嚴重的時候，兩個語言模型各漏掉一半以上。" },
   { href: "https://github.com/WenyuChiou/household-spending-aging", en: "U.S. household spending", zh: "美國家戶支出",
     enText: "Our preprint asks how an aging population could change what households spend and how gasoline prices affect the result.",
     zhText: "我們的預印本探討人口老化可能如何改變家戶支出，以及汽油價格對結果的影響。" },
@@ -132,7 +137,7 @@ export const content = {
       topics: TOPICS.map((t) => ({ title: t.en, q: t.enQ, how: t.enHow, alt: `${t.en}. ${t.enQ} ${t.enHow}` })),
       buttons: { website: "Website", scholar: "Google Scholar", linkedin: "LinkedIn", threads: "Threads", orcid: "ORCID", mail: "Email", cv: "CV", coffee: "Buy me a coffee" },
       h: { research: "Research and code", projects: "Open-source tools", merged: "Merged into other people’s projects", activity: "Activity" },
-      studies: studies.map(({ href, en, enText }) => ({ href, name: en, text: enText })),
+      studies: studies.map(({ href, en, enText, paper }) => ({ href, name: en, text: enText, paper: paper && { href: paper.href, name: paper.en } })),
       wrr: { chip: WRR.enChip, q: WRR.enQ, alt: `${WRR.enChip}. ${WRR.enQ}` },
       abm: { chip: ABM.enChip, q: ABM.enQ, alt: `${ABM.enChip}. ${ABM.enQ}` },
       forks: (n) => `${n} forks`,
@@ -159,7 +164,7 @@ export const content = {
          The coffee label is the one the earlier zh README showed next to its coffee badge. */
       buttons: { website: "網站", scholar: "Google Scholar", linkedin: "LinkedIn", threads: "Threads", orcid: "ORCID", mail: "Email", cv: "CV", coffee: "支持我的開源專案" },
       h: { research: "研究與程式碼", projects: "開源工具", merged: "合併進別人專案的 PR", activity: "動態" },
-      studies: studies.map(({ href, zh, zhText }) => ({ href, name: zh, text: zhText })),
+      studies: studies.map(({ href, zh, zhText, paper }) => ({ href, name: zh, text: zhText, paper: paper && { href: paper.href, name: paper.zh } })),
       wrr: { chip: WRR.zhChip, q: WRR.zhQ.split("|").join(""), qLines: WRR.zhQ.split("|"), alt: `${WRR.zhChip}。${WRR.zhQ.split("|").join("")}` },
       abm: { chip: ABM.zhChip, q: ABM.zhQ.split("|").join(""), qLines: ABM.zhQ.split("|"), alt: `${ABM.zhChip}。${ABM.zhQ.split("|").join("")}` },
       forks: (n) => `${n} 個 fork`,

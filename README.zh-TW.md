@@ -20,6 +20,7 @@
 <ul>
 <li><a href="https://github.com/ethanyang28/LLM_ABM_Flood"><b>模擬城市的防洪決策</b></a> · 在我們已發表的研究中，由 AI 模擬的家戶採取防洪措施的步調，比依循固定規則的家戶緩慢。</li>
 <li><a href="https://github.com/WenyuChiou/FLOODABM"><b>FLOODABM</b></a> · 我用 937 份問卷建立模型，模擬紐澤西州 52,141 戶的洪災損失。</li>
+<li><a href="https://github.com/WenyuChiou/typ-longitudinal-llm-reproduction"><b>長期調查中的症狀變化</b></a> · 我們的 <a href="https://doi.org/10.31234/tw682">PsyArXiv 預印本</a>發現，臺灣年輕人回報症狀比平常嚴重的時候，兩個語言模型各漏掉一半以上。</li>
 <li><a href="https://github.com/WenyuChiou/household-spending-aging"><b>美國家戶支出</b></a> · 我們的預印本探討人口老化可能如何改變家戶支出，以及汽油價格對結果的影響。</li>
 </ul>
 <p>
