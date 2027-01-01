@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="1156" viewBox="0 0 830 1156" role="img" aria-labelledby="aiprofileSummaryTitle aiprofileSummaryDesc">
 <title id="aiprofileSummaryTitle">AI Collaboration Record — All time</title>
-<desc id="aiprofileSummaryDesc">1396 AI-attributed commits, 1444 AI actor presences across 128 active AI days (author dates), 3 AI providers. Voxel collaboration landscape 2026-10-09 to 2026-12-31, peak day 68 commits (2026-12-15); linear scale 0 to 70 commits/day; dual pillars encode AI-attributed and Other commits; publishable dates only. Generated 2026-12-31.</desc>
+<desc id="aiprofileSummaryDesc">1396 AI-attributed commits, 1444 AI actor presences across 128 active AI days (author dates), 3 AI providers. Voxel collaboration landscape 2026-10-10 to 2027-01-01, peak day 68 commits (2026-12-15); linear scale 0 to 70 commits/day; dual pillars encode AI-attributed and Other commits; publishable dates only. Generated 2027-01-01.</desc>
 <style>
   @keyframes minerMine {
     0% { transform: translate(0px, 0px); }
@@ -53,13 +53,13 @@
 <rect x="24" y="23" width="16" height="16" rx="3" fill="#fbfdff" stroke="#005cc5" stroke-width="1"/>
 <rect x="29" y="28" width="6" height="6" rx="1" fill="#005cc5"/>
 <text x="48" y="36" font-family="'IBM Plex Sans Condensed', 'Aptos Display', 'Segoe UI', 'DejaVu Sans Condensed', sans-serif" font-size="18" font-weight="600" fill="#172033" text-anchor="start">AI Collaboration Record</text>
-<text x="806" y="36" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="400" fill="#52647a" text-anchor="end">All time · snapshot 2026-12-31</text>
+<text x="806" y="36" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="400" fill="#52647a" text-anchor="end">All time · snapshot 2027-01-01</text>
 <line x1="24" y1="56" x2="806" y2="56" stroke="#c2d3e5"/>
 <text x="24" y="116" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="40" font-weight="700" fill="#005cc5" text-anchor="start">1396</text>
 <text x="24" y="140" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">AI-attributed commits</text>
-<text x="24" y="158" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="600" fill="#172033" text-anchor="start">40% of 3461 unique commits scanned</text>
+<text x="24" y="158" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="600" fill="#172033" text-anchor="start">40% of 3469 unique commits scanned</text>
 <rect x="24" y="166" width="222" height="6" rx="2" fill="#d9eaff"/>
-<rect x="24" y="166" width="90" height="6" rx="2" fill="#005cc5"/>
+<rect x="24" y="166" width="89" height="6" rx="2" fill="#005cc5"/>
 <line x1="270" y1="72" x2="270" y2="176" stroke="#c2d3e5"/>
 <text x="284" y="116" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="18" font-weight="600" fill="#172033" text-anchor="start">128</text>
 <text x="284" y="140" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">Active AI days</text>
@@ -71,7 +71,7 @@
 <text x="552" y="116" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="18" font-weight="600" fill="#172033" text-anchor="start">1444</text>
 <text x="552" y="140" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">AI actor presences</text>
 <line x1="672" y1="72" x2="672" y2="176" stroke="#c2d3e5"/>
-<text x="686" y="116" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="18" font-weight="600" fill="#172033" text-anchor="start">2065</text>
+<text x="686" y="116" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="18" font-weight="600" fill="#172033" text-anchor="start">2073</text>
 <text x="686" y="140" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">Unattributed commits</text>
 <rect x="24" y="204" width="2" height="12" rx="1" fill="#c2d3e5"/>
 <line x1="26" y1="208" x2="38" y2="208" stroke="#c2d3e5" stroke-opacity="0.65"/>
@@ -89,7 +89,7 @@
 <text x="751" y="235" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">35</text>
 <line x1="743" y1="248" x2="746" y2="248" stroke="#c2d3e5"/>
 <text x="751" y="251" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">0</text>
-<text x="30" y="270" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="600" fill="#52647a" text-anchor="start">Oct 09, 2026 — Nov 05, 2026</text>
+<text x="30" y="270" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="600" fill="#52647a" text-anchor="start">Oct 10, 2026 — Nov 06, 2026</text>
 <path class="terrain-top" d="M 30 364 l 18 -12 h 680 l -18 12 Z" fill="#5b8c32"/>
 <path d="M 30 364 l 18 -12" stroke="#6fa83e" stroke-width="1"/>
 <path d="M 54 364 l 18 -12" stroke="#6fa83e" stroke-width="1"/>
@@ -269,128 +269,128 @@
 <rect x="311" y="384" width="3" height="3" rx="0" fill="#7dd3fc"/>
 <rect x="546" y="387" width="5" height="4" rx="0" fill="#0284c7"/>
 <rect x="551" y="384" width="3" height="3" rx="0" fill="#7dd3fc"/>
-<rect x="43" y="352.057143" width="8" height="11.942857" fill="#94a3b8"/>
-<path d="M 43 352.057143 L 46 349.557143 L 54 349.557143 L 51 352.057143 Z" fill="#cbd5e1"/>
-<path d="M 51 364 L 51 352.057143 L 54 349.557143 L 54 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="41" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-09">09</text>
-<rect x="67" y="362.914286" width="8" height="1.085714" fill="#94a3b8"/>
-<path d="M 67 362.914286 L 70 360.414286 L 78 360.414286 L 75 362.914286 Z" fill="#cbd5e1"/>
-<path d="M 75 364 L 75 362.914286 L 78 360.414286 L 78 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="65" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-10">10</text>
-<rect x="80" y="362.914286" width="8" height="1.085714" fill="#0ea5e9"/>
-<path d="M 80 362.914286 L 83 360.414286 L 91 360.414286 L 88 362.914286 Z" fill="#7dd3fc"/>
-<path d="M 88 364 L 88 362.914286 L 91 360.414286 L 91 361.5 Z" fill="#0284c7"/>
-<rect x="91" y="359.657143" width="8" height="4.342857" fill="#94a3b8"/>
-<path d="M 91 359.657143 L 94 357.157143 L 102 357.157143 L 99 359.657143 Z" fill="#cbd5e1"/>
-<path d="M 99 364 L 99 359.657143 L 102 357.157143 L 102 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="89" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-11">11</text>
-<rect x="115" y="348.8" width="8" height="15.2" fill="#94a3b8"/>
-<path d="M 115 348.8 L 118 346.3 L 126 346.3 L 123 348.8 Z" fill="#cbd5e1"/>
-<path d="M 123 364 L 123 348.8 L 126 346.3 L 126 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="113" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-12">12</text>
-<rect x="139" y="350.971429" width="8" height="13.028571" fill="#94a3b8"/>
-<path d="M 139 350.971429 L 142 348.471429 L 150 348.471429 L 147 350.971429 Z" fill="#cbd5e1"/>
-<path d="M 147 364 L 147 350.971429 L 150 348.471429 L 150 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="137" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-13">13</text>
-<rect x="163" y="355.314286" width="8" height="8.685714" fill="#94a3b8"/>
-<path d="M 163 355.314286 L 166 352.814286 L 174 352.814286 L 171 355.314286 Z" fill="#cbd5e1"/>
-<path d="M 171 364 L 171 355.314286 L 174 352.814286 L 174 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="161" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-14">14</text>
-<rect x="187" y="332.514286" width="8" height="31.485714" fill="#94a3b8"/>
-<path d="M 187 332.514286 L 190 330.014286 L 198 330.014286 L 195 332.514286 Z" fill="#cbd5e1"/>
-<path d="M 195 364 L 195 332.514286 L 198 330.014286 L 198 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="185" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-15">15</text>
-<rect x="200" y="362.914286" width="8" height="1.085714" fill="#0ea5e9"/>
-<path d="M 200 362.914286 L 203 360.414286 L 211 360.414286 L 208 362.914286 Z" fill="#7dd3fc"/>
-<path d="M 208 364 L 208 362.914286 L 211 360.414286 L 211 361.5 Z" fill="#0284c7"/>
-<rect x="211" y="358.571429" width="8" height="5.428571" fill="#94a3b8"/>
-<path d="M 211 358.571429 L 214 356.071429 L 222 356.071429 L 219 358.571429 Z" fill="#cbd5e1"/>
-<path d="M 219 364 L 219 358.571429 L 222 356.071429 L 222 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="209" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-16">16</text>
-<rect x="224" y="361.828571" width="8" height="2.171429" fill="#0ea5e9"/>
-<path d="M 224 361.828571 L 227 359.328571 L 235 359.328571 L 232 361.828571 Z" fill="#7dd3fc"/>
-<path d="M 232 364 L 232 361.828571 L 235 359.328571 L 235 361.5 Z" fill="#0284c7"/>
-<text class="voxel-date" x="233" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-17">17</text>
-<rect x="259" y="359.657143" width="8" height="4.342857" fill="#94a3b8"/>
-<path d="M 259 359.657143 L 262 357.157143 L 270 357.157143 L 267 359.657143 Z" fill="#cbd5e1"/>
-<path d="M 267 364 L 267 359.657143 L 270 357.157143 L 270 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="257" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-18">18</text>
-<rect x="283" y="354.228571" width="8" height="9.771429" fill="#94a3b8"/>
-<path d="M 283 354.228571 L 286 351.728571 L 294 351.728571 L 291 354.228571 Z" fill="#cbd5e1"/>
-<path d="M 291 364 L 291 354.228571 L 294 351.728571 L 294 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="281" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-19">19</text>
-<rect x="307" y="356.4" width="8" height="7.6" fill="#94a3b8"/>
-<path d="M 307 356.4 L 310 353.9 L 318 353.9 L 315 356.4 Z" fill="#cbd5e1"/>
-<path d="M 315 364 L 315 356.4 L 318 353.9 L 318 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="305" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-20">20</text>
-<rect x="331" y="359.657143" width="8" height="4.342857" fill="#94a3b8"/>
-<path d="M 331 359.657143 L 334 357.157143 L 342 357.157143 L 339 359.657143 Z" fill="#cbd5e1"/>
-<path d="M 339 364 L 339 359.657143 L 342 357.157143 L 342 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="329" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-21">21</text>
-<rect x="355" y="331.428571" width="8" height="32.571429" fill="#94a3b8"/>
-<path d="M 355 331.428571 L 358 328.928571 L 366 328.928571 L 363 331.428571 Z" fill="#cbd5e1"/>
-<path d="M 363 364 L 363 331.428571 L 366 328.928571 L 366 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="353" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-22">22</text>
-<rect x="379" y="302.114286" width="8" height="61.885714" fill="#94a3b8"/>
-<path d="M 379 302.114286 L 382 299.614286 L 390 299.614286 L 387 302.114286 Z" fill="#cbd5e1"/>
-<path d="M 387 364 L 387 302.114286 L 390 299.614286 L 390 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="377" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-23">23</text>
-<rect x="403" y="356.4" width="8" height="7.6" fill="#94a3b8"/>
-<path d="M 403 356.4 L 406 353.9 L 414 353.9 L 411 356.4 Z" fill="#cbd5e1"/>
-<path d="M 411 364 L 411 356.4 L 414 353.9 L 414 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="401" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-24">24</text>
-<rect x="427" y="322.742857" width="8" height="41.257143" fill="#94a3b8"/>
-<path d="M 427 322.742857 L 430 320.242857 L 438 320.242857 L 435 322.742857 Z" fill="#cbd5e1"/>
-<path d="M 435 364 L 435 322.742857 L 438 320.242857 L 438 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="425" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-25">25</text>
-<rect x="451" y="331.428571" width="8" height="32.571429" fill="#94a3b8"/>
-<path d="M 451 331.428571 L 454 328.928571 L 462 328.928571 L 459 331.428571 Z" fill="#cbd5e1"/>
-<path d="M 459 364 L 459 331.428571 L 462 328.928571 L 462 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="449" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-26">26</text>
-<rect x="475" y="350.971429" width="8" height="13.028571" fill="#94a3b8"/>
-<path d="M 475 350.971429 L 478 348.471429 L 486 348.471429 L 483 350.971429 Z" fill="#cbd5e1"/>
-<path d="M 483 364 L 483 350.971429 L 486 348.471429 L 486 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="473" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-27">27</text>
-<rect x="499" y="339.028571" width="8" height="24.971429" fill="#94a3b8"/>
-<path d="M 499 339.028571 L 502 336.528571 L 510 336.528571 L 507 339.028571 Z" fill="#cbd5e1"/>
-<path d="M 507 364 L 507 339.028571 L 510 336.528571 L 510 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="497" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-28">28</text>
-<rect x="523" y="318.4" width="8" height="45.6" fill="#94a3b8"/>
-<path d="M 523 318.4 L 526 315.9 L 534 315.9 L 531 318.4 Z" fill="#cbd5e1"/>
-<path d="M 531 364 L 531 318.4 L 534 315.9 L 534 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="521" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-29">29</text>
-<rect x="536" y="362.914286" width="8" height="1.085714" fill="#0ea5e9"/>
-<path d="M 536 362.914286 L 539 360.414286 L 547 360.414286 L 544 362.914286 Z" fill="#7dd3fc"/>
-<path d="M 544 364 L 544 362.914286 L 547 360.414286 L 547 361.5 Z" fill="#0284c7"/>
+<rect x="43" y="362.914286" width="8" height="1.085714" fill="#94a3b8"/>
+<path d="M 43 362.914286 L 46 360.414286 L 54 360.414286 L 51 362.914286 Z" fill="#cbd5e1"/>
+<path d="M 51 364 L 51 362.914286 L 54 360.414286 L 54 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="41" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-10">10</text>
+<rect x="56" y="362.914286" width="8" height="1.085714" fill="#0ea5e9"/>
+<path d="M 56 362.914286 L 59 360.414286 L 67 360.414286 L 64 362.914286 Z" fill="#7dd3fc"/>
+<path d="M 64 364 L 64 362.914286 L 67 360.414286 L 67 361.5 Z" fill="#0284c7"/>
+<rect x="67" y="359.657143" width="8" height="4.342857" fill="#94a3b8"/>
+<path d="M 67 359.657143 L 70 357.157143 L 78 357.157143 L 75 359.657143 Z" fill="#cbd5e1"/>
+<path d="M 75 364 L 75 359.657143 L 78 357.157143 L 78 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="65" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-11">11</text>
+<rect x="91" y="348.8" width="8" height="15.2" fill="#94a3b8"/>
+<path d="M 91 348.8 L 94 346.3 L 102 346.3 L 99 348.8 Z" fill="#cbd5e1"/>
+<path d="M 99 364 L 99 348.8 L 102 346.3 L 102 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="89" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-12">12</text>
+<rect x="115" y="350.971429" width="8" height="13.028571" fill="#94a3b8"/>
+<path d="M 115 350.971429 L 118 348.471429 L 126 348.471429 L 123 350.971429 Z" fill="#cbd5e1"/>
+<path d="M 123 364 L 123 350.971429 L 126 348.471429 L 126 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="113" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-13">13</text>
+<rect x="139" y="355.314286" width="8" height="8.685714" fill="#94a3b8"/>
+<path d="M 139 355.314286 L 142 352.814286 L 150 352.814286 L 147 355.314286 Z" fill="#cbd5e1"/>
+<path d="M 147 364 L 147 355.314286 L 150 352.814286 L 150 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="137" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-14">14</text>
+<rect x="163" y="332.514286" width="8" height="31.485714" fill="#94a3b8"/>
+<path d="M 163 332.514286 L 166 330.014286 L 174 330.014286 L 171 332.514286 Z" fill="#cbd5e1"/>
+<path d="M 171 364 L 171 332.514286 L 174 330.014286 L 174 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="161" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-15">15</text>
+<rect x="176" y="362.914286" width="8" height="1.085714" fill="#0ea5e9"/>
+<path d="M 176 362.914286 L 179 360.414286 L 187 360.414286 L 184 362.914286 Z" fill="#7dd3fc"/>
+<path d="M 184 364 L 184 362.914286 L 187 360.414286 L 187 361.5 Z" fill="#0284c7"/>
+<rect x="187" y="358.571429" width="8" height="5.428571" fill="#94a3b8"/>
+<path d="M 187 358.571429 L 190 356.071429 L 198 356.071429 L 195 358.571429 Z" fill="#cbd5e1"/>
+<path d="M 195 364 L 195 358.571429 L 198 356.071429 L 198 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="185" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-16">16</text>
+<rect x="200" y="361.828571" width="8" height="2.171429" fill="#0ea5e9"/>
+<path d="M 200 361.828571 L 203 359.328571 L 211 359.328571 L 208 361.828571 Z" fill="#7dd3fc"/>
+<path d="M 208 364 L 208 361.828571 L 211 359.328571 L 211 361.5 Z" fill="#0284c7"/>
+<text class="voxel-date" x="209" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-17">17</text>
+<rect x="235" y="359.657143" width="8" height="4.342857" fill="#94a3b8"/>
+<path d="M 235 359.657143 L 238 357.157143 L 246 357.157143 L 243 359.657143 Z" fill="#cbd5e1"/>
+<path d="M 243 364 L 243 359.657143 L 246 357.157143 L 246 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="233" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-18">18</text>
+<rect x="259" y="354.228571" width="8" height="9.771429" fill="#94a3b8"/>
+<path d="M 259 354.228571 L 262 351.728571 L 270 351.728571 L 267 354.228571 Z" fill="#cbd5e1"/>
+<path d="M 267 364 L 267 354.228571 L 270 351.728571 L 270 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="257" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-19">19</text>
+<rect x="283" y="356.4" width="8" height="7.6" fill="#94a3b8"/>
+<path d="M 283 356.4 L 286 353.9 L 294 353.9 L 291 356.4 Z" fill="#cbd5e1"/>
+<path d="M 291 364 L 291 356.4 L 294 353.9 L 294 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="281" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-20">20</text>
+<rect x="307" y="359.657143" width="8" height="4.342857" fill="#94a3b8"/>
+<path d="M 307 359.657143 L 310 357.157143 L 318 357.157143 L 315 359.657143 Z" fill="#cbd5e1"/>
+<path d="M 315 364 L 315 359.657143 L 318 357.157143 L 318 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="305" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-21">21</text>
+<rect x="331" y="331.428571" width="8" height="32.571429" fill="#94a3b8"/>
+<path d="M 331 331.428571 L 334 328.928571 L 342 328.928571 L 339 331.428571 Z" fill="#cbd5e1"/>
+<path d="M 339 364 L 339 331.428571 L 342 328.928571 L 342 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="329" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-22">22</text>
+<rect x="355" y="302.114286" width="8" height="61.885714" fill="#94a3b8"/>
+<path d="M 355 302.114286 L 358 299.614286 L 366 299.614286 L 363 302.114286 Z" fill="#cbd5e1"/>
+<path d="M 363 364 L 363 302.114286 L 366 299.614286 L 366 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="353" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-23">23</text>
+<rect x="379" y="356.4" width="8" height="7.6" fill="#94a3b8"/>
+<path d="M 379 356.4 L 382 353.9 L 390 353.9 L 387 356.4 Z" fill="#cbd5e1"/>
+<path d="M 387 364 L 387 356.4 L 390 353.9 L 390 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="377" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-24">24</text>
+<rect x="403" y="322.742857" width="8" height="41.257143" fill="#94a3b8"/>
+<path d="M 403 322.742857 L 406 320.242857 L 414 320.242857 L 411 322.742857 Z" fill="#cbd5e1"/>
+<path d="M 411 364 L 411 322.742857 L 414 320.242857 L 414 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="401" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-25">25</text>
+<rect x="427" y="331.428571" width="8" height="32.571429" fill="#94a3b8"/>
+<path d="M 427 331.428571 L 430 328.928571 L 438 328.928571 L 435 331.428571 Z" fill="#cbd5e1"/>
+<path d="M 435 364 L 435 331.428571 L 438 328.928571 L 438 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="425" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-26">26</text>
+<rect x="451" y="350.971429" width="8" height="13.028571" fill="#94a3b8"/>
+<path d="M 451 350.971429 L 454 348.471429 L 462 348.471429 L 459 350.971429 Z" fill="#cbd5e1"/>
+<path d="M 459 364 L 459 350.971429 L 462 348.471429 L 462 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="449" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-27">27</text>
+<rect x="475" y="339.028571" width="8" height="24.971429" fill="#94a3b8"/>
+<path d="M 475 339.028571 L 478 336.528571 L 486 336.528571 L 483 339.028571 Z" fill="#cbd5e1"/>
+<path d="M 483 364 L 483 339.028571 L 486 336.528571 L 486 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="473" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-28">28</text>
+<rect x="499" y="318.4" width="8" height="45.6" fill="#94a3b8"/>
+<path d="M 499 318.4 L 502 315.9 L 510 315.9 L 507 318.4 Z" fill="#cbd5e1"/>
+<path d="M 507 364 L 507 318.4 L 510 315.9 L 510 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="497" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-29">29</text>
+<rect x="512" y="362.914286" width="8" height="1.085714" fill="#0ea5e9"/>
+<path d="M 512 362.914286 L 515 360.414286 L 523 360.414286 L 520 362.914286 Z" fill="#7dd3fc"/>
+<path d="M 520 364 L 520 362.914286 L 523 360.414286 L 523 361.5 Z" fill="#0284c7"/>
+<rect x="523" y="356.4" width="8" height="7.6" fill="#94a3b8"/>
+<path d="M 523 356.4 L 526 353.9 L 534 353.9 L 531 356.4 Z" fill="#cbd5e1"/>
+<path d="M 531 364 L 531 356.4 L 534 353.9 L 534 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="521" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-30">30</text>
 <rect x="547" y="356.4" width="8" height="7.6" fill="#94a3b8"/>
 <path d="M 547 356.4 L 550 353.9 L 558 353.9 L 555 356.4 Z" fill="#cbd5e1"/>
 <path d="M 555 364 L 555 356.4 L 558 353.9 L 558 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="545" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-30">30</text>
-<rect x="571" y="356.4" width="8" height="7.6" fill="#94a3b8"/>
-<path d="M 571 356.4 L 574 353.9 L 582 353.9 L 579 356.4 Z" fill="#cbd5e1"/>
-<path d="M 579 364 L 579 356.4 L 582 353.9 L 582 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="569" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-31">31</text>
-<rect x="595" y="329.257143" width="8" height="34.742857" fill="#94a3b8"/>
-<path d="M 595 329.257143 L 598 326.757143 L 606 326.757143 L 603 329.257143 Z" fill="#cbd5e1"/>
-<path d="M 603 364 L 603 329.257143 L 606 326.757143 L 606 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="593" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-01">01</text>
+<text class="voxel-date" x="545" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-10-31">31</text>
+<rect x="571" y="329.257143" width="8" height="34.742857" fill="#94a3b8"/>
+<path d="M 571 329.257143 L 574 326.757143 L 582 326.757143 L 579 329.257143 Z" fill="#cbd5e1"/>
+<path d="M 579 364 L 579 329.257143 L 582 326.757143 L 582 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="569" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-01">01</text>
+<rect x="595" y="360.742857" width="8" height="3.257143" fill="#94a3b8"/>
+<path d="M 595 360.742857 L 598 358.242857 L 606 358.242857 L 603 360.742857 Z" fill="#cbd5e1"/>
+<path d="M 603 364 L 603 360.742857 L 606 358.242857 L 606 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="593" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-02">02</text>
 <rect x="619" y="360.742857" width="8" height="3.257143" fill="#94a3b8"/>
 <path d="M 619 360.742857 L 622 358.242857 L 630 358.242857 L 627 360.742857 Z" fill="#cbd5e1"/>
 <path d="M 627 364 L 627 360.742857 L 630 358.242857 L 630 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="617" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-02">02</text>
-<rect x="643" y="360.742857" width="8" height="3.257143" fill="#94a3b8"/>
-<path d="M 643 360.742857 L 646 358.242857 L 654 358.242857 L 651 360.742857 Z" fill="#cbd5e1"/>
-<path d="M 651 364 L 651 360.742857 L 654 358.242857 L 654 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="641" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-03">03</text>
-<rect x="667" y="358.571429" width="8" height="5.428571" fill="#94a3b8"/>
-<path d="M 667 358.571429 L 670 356.071429 L 678 356.071429 L 675 358.571429 Z" fill="#cbd5e1"/>
-<path d="M 675 364 L 675 358.571429 L 678 356.071429 L 678 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="665" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-04">04</text>
-<rect x="691" y="360.742857" width="8" height="3.257143" fill="#94a3b8"/>
-<path d="M 691 360.742857 L 694 358.242857 L 702 358.242857 L 699 360.742857 Z" fill="#cbd5e1"/>
-<path d="M 699 364 L 699 360.742857 L 702 358.242857 L 702 361.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="689" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-05">05</text>
-<text x="30" y="458" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="600" fill="#52647a" text-anchor="start">Nov 06, 2026 — Dec 03, 2026</text>
+<text class="voxel-date" x="617" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-03">03</text>
+<rect x="643" y="358.571429" width="8" height="5.428571" fill="#94a3b8"/>
+<path d="M 643 358.571429 L 646 356.071429 L 654 356.071429 L 651 358.571429 Z" fill="#cbd5e1"/>
+<path d="M 651 364 L 651 358.571429 L 654 356.071429 L 654 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="641" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-04">04</text>
+<rect x="667" y="360.742857" width="8" height="3.257143" fill="#94a3b8"/>
+<path d="M 667 360.742857 L 670 358.242857 L 678 358.242857 L 675 360.742857 Z" fill="#cbd5e1"/>
+<path d="M 675 364 L 675 360.742857 L 678 358.242857 L 678 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="665" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-05">05</text>
+<rect x="691" y="354.228571" width="8" height="9.771429" fill="#94a3b8"/>
+<path d="M 691 354.228571 L 694 351.728571 L 702 351.728571 L 699 354.228571 Z" fill="#cbd5e1"/>
+<path d="M 699 364 L 699 354.228571 L 702 351.728571 L 702 361.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="689" y="423" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-06">06</text>
+<text x="30" y="458" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="600" fill="#52647a" text-anchor="start">Nov 07, 2026 — Dec 04, 2026</text>
 <path class="terrain-top" d="M 30 552 l 18 -12 h 680 l -18 12 Z" fill="#5b8c32"/>
 <path d="M 30 552 l 18 -12" stroke="#6fa83e" stroke-width="1"/>
 <path d="M 54 552 l 18 -12" stroke="#6fa83e" stroke-width="1"/>
@@ -570,125 +570,125 @@
 <rect x="311" y="572" width="3" height="3" rx="0" fill="#7dd3fc"/>
 <rect x="546" y="575" width="5" height="4" rx="0" fill="#0284c7"/>
 <rect x="551" y="572" width="3" height="3" rx="0" fill="#7dd3fc"/>
-<rect x="43" y="542.228571" width="8" height="9.771429" fill="#94a3b8"/>
-<path d="M 43 542.228571 L 46 539.728571 L 54 539.728571 L 51 542.228571 Z" fill="#cbd5e1"/>
-<path d="M 51 552 L 51 542.228571 L 54 539.728571 L 54 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="41" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-06">06</text>
-<rect x="67" y="536.8" width="8" height="15.2" fill="#94a3b8"/>
-<path d="M 67 536.8 L 70 534.3 L 78 534.3 L 75 536.8 Z" fill="#cbd5e1"/>
-<path d="M 75 552 L 75 536.8 L 78 534.3 L 78 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="65" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-07">07</text>
+<rect x="43" y="536.8" width="8" height="15.2" fill="#94a3b8"/>
+<path d="M 43 536.8 L 46 534.3 L 54 534.3 L 51 536.8 Z" fill="#cbd5e1"/>
+<path d="M 51 552 L 51 536.8 L 54 534.3 L 54 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="41" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-07">07</text>
+<rect x="67" y="548.742857" width="8" height="3.257143" fill="#94a3b8"/>
+<path d="M 67 548.742857 L 70 546.242857 L 78 546.242857 L 75 548.742857 Z" fill="#cbd5e1"/>
+<path d="M 75 552 L 75 548.742857 L 78 546.242857 L 78 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="65" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-08">08</text>
 <rect x="91" y="548.742857" width="8" height="3.257143" fill="#94a3b8"/>
 <path d="M 91 548.742857 L 94 546.242857 L 102 546.242857 L 99 548.742857 Z" fill="#cbd5e1"/>
 <path d="M 99 552 L 99 548.742857 L 102 546.242857 L 102 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="89" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-08">08</text>
-<rect x="115" y="548.742857" width="8" height="3.257143" fill="#94a3b8"/>
-<path d="M 115 548.742857 L 118 546.242857 L 126 546.242857 L 123 548.742857 Z" fill="#cbd5e1"/>
-<path d="M 123 552 L 123 548.742857 L 126 546.242857 L 126 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="113" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-09">09</text>
-<rect x="139" y="547.657143" width="8" height="4.342857" fill="#94a3b8"/>
-<path d="M 139 547.657143 L 142 545.157143 L 150 545.157143 L 147 547.657143 Z" fill="#cbd5e1"/>
-<path d="M 147 552 L 147 547.657143 L 150 545.157143 L 150 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="137" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-10">10</text>
-<rect x="163" y="549.828571" width="8" height="2.171429" fill="#94a3b8"/>
-<path d="M 163 549.828571 L 166 547.328571 L 174 547.328571 L 171 549.828571 Z" fill="#cbd5e1"/>
-<path d="M 171 552 L 171 549.828571 L 174 547.328571 L 174 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="161" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-11">11</text>
-<rect x="176" y="545.485714" width="8" height="6.514286" fill="#0ea5e9"/>
-<path d="M 176 545.485714 L 179 542.985714 L 187 542.985714 L 184 545.485714 Z" fill="#7dd3fc"/>
-<path d="M 184 552 L 184 545.485714 L 187 542.985714 L 187 549.5 Z" fill="#0284c7"/>
-<rect x="187" y="540.057143" width="8" height="11.942857" fill="#94a3b8"/>
-<path d="M 187 540.057143 L 190 537.557143 L 198 537.557143 L 195 540.057143 Z" fill="#cbd5e1"/>
-<path d="M 195 552 L 195 540.057143 L 198 537.557143 L 198 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="185" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-12">12</text>
-<rect x="211" y="547.657143" width="8" height="4.342857" fill="#94a3b8"/>
-<path d="M 211 547.657143 L 214 545.157143 L 222 545.157143 L 219 547.657143 Z" fill="#cbd5e1"/>
-<path d="M 219 552 L 219 547.657143 L 222 545.157143 L 222 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="209" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-13">13</text>
-<rect x="235" y="550.914286" width="8" height="1.085714" fill="#94a3b8"/>
-<path d="M 235 550.914286 L 238 548.414286 L 246 548.414286 L 243 550.914286 Z" fill="#cbd5e1"/>
-<path d="M 243 552 L 243 550.914286 L 246 548.414286 L 246 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="233" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-14">14</text>
-<rect x="248" y="549.828571" width="8" height="2.171429" fill="#0ea5e9"/>
-<path d="M 248 549.828571 L 251 547.328571 L 259 547.328571 L 256 549.828571 Z" fill="#7dd3fc"/>
-<path d="M 256 552 L 256 549.828571 L 259 547.328571 L 259 549.5 Z" fill="#0284c7"/>
-<rect x="259" y="543.314286" width="8" height="8.685714" fill="#94a3b8"/>
-<path d="M 259 543.314286 L 262 540.814286 L 270 540.814286 L 267 543.314286 Z" fill="#cbd5e1"/>
-<path d="M 267 552 L 267 543.314286 L 270 540.814286 L 270 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="257" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-15">15</text>
-<rect x="283" y="546.571429" width="8" height="5.428571" fill="#94a3b8"/>
-<path d="M 283 546.571429 L 286 544.071429 L 294 544.071429 L 291 546.571429 Z" fill="#cbd5e1"/>
-<path d="M 291 552 L 291 546.571429 L 294 544.071429 L 294 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="281" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-16">16</text>
-<rect x="307" y="549.828571" width="8" height="2.171429" fill="#94a3b8"/>
-<path d="M 307 549.828571 L 310 547.328571 L 318 547.328571 L 315 549.828571 Z" fill="#cbd5e1"/>
-<path d="M 315 552 L 315 549.828571 L 318 547.328571 L 318 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="305" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-17">17</text>
-<rect x="331" y="547.657143" width="8" height="4.342857" fill="#94a3b8"/>
-<path d="M 331 547.657143 L 334 545.157143 L 342 545.157143 L 339 547.657143 Z" fill="#cbd5e1"/>
-<path d="M 339 552 L 339 547.657143 L 342 545.157143 L 342 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="329" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-18">18</text>
-<rect x="355" y="545.485714" width="8" height="6.514286" fill="#94a3b8"/>
-<path d="M 355 545.485714 L 358 542.985714 L 366 542.985714 L 363 545.485714 Z" fill="#cbd5e1"/>
-<path d="M 363 552 L 363 545.485714 L 366 542.985714 L 366 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="353" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-19">19</text>
-<rect x="379" y="546.571429" width="8" height="5.428571" fill="#94a3b8"/>
-<path d="M 379 546.571429 L 382 544.071429 L 390 544.071429 L 387 546.571429 Z" fill="#cbd5e1"/>
-<path d="M 387 552 L 387 546.571429 L 390 544.071429 L 390 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="377" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-20">20</text>
-<rect x="403" y="536.8" width="8" height="15.2" fill="#94a3b8"/>
-<path d="M 403 536.8 L 406 534.3 L 414 534.3 L 411 536.8 Z" fill="#cbd5e1"/>
-<path d="M 411 552 L 411 536.8 L 414 534.3 L 414 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="401" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-21">21</text>
-<rect x="427" y="533.542857" width="8" height="18.457143" fill="#94a3b8"/>
-<path d="M 427 533.542857 L 430 531.042857 L 438 531.042857 L 435 533.542857 Z" fill="#cbd5e1"/>
-<path d="M 435 552 L 435 533.542857 L 438 531.042857 L 438 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="425" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-22">22</text>
-<rect x="451" y="548.742857" width="8" height="3.257143" fill="#94a3b8"/>
-<path d="M 451 548.742857 L 454 546.242857 L 462 546.242857 L 459 548.742857 Z" fill="#cbd5e1"/>
-<path d="M 459 552 L 459 548.742857 L 462 546.242857 L 462 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="449" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-23">23</text>
-<rect x="475" y="543.314286" width="8" height="8.685714" fill="#94a3b8"/>
-<path d="M 475 543.314286 L 478 540.814286 L 486 540.814286 L 483 543.314286 Z" fill="#cbd5e1"/>
-<path d="M 483 552 L 483 543.314286 L 486 540.814286 L 486 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="473" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-24">24</text>
+<text class="voxel-date" x="89" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-09">09</text>
+<rect x="115" y="547.657143" width="8" height="4.342857" fill="#94a3b8"/>
+<path d="M 115 547.657143 L 118 545.157143 L 126 545.157143 L 123 547.657143 Z" fill="#cbd5e1"/>
+<path d="M 123 552 L 123 547.657143 L 126 545.157143 L 126 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="113" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-10">10</text>
+<rect x="139" y="549.828571" width="8" height="2.171429" fill="#94a3b8"/>
+<path d="M 139 549.828571 L 142 547.328571 L 150 547.328571 L 147 549.828571 Z" fill="#cbd5e1"/>
+<path d="M 147 552 L 147 549.828571 L 150 547.328571 L 150 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="137" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-11">11</text>
+<rect x="152" y="545.485714" width="8" height="6.514286" fill="#0ea5e9"/>
+<path d="M 152 545.485714 L 155 542.985714 L 163 542.985714 L 160 545.485714 Z" fill="#7dd3fc"/>
+<path d="M 160 552 L 160 545.485714 L 163 542.985714 L 163 549.5 Z" fill="#0284c7"/>
+<rect x="163" y="540.057143" width="8" height="11.942857" fill="#94a3b8"/>
+<path d="M 163 540.057143 L 166 537.557143 L 174 537.557143 L 171 540.057143 Z" fill="#cbd5e1"/>
+<path d="M 171 552 L 171 540.057143 L 174 537.557143 L 174 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="161" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-12">12</text>
+<rect x="187" y="547.657143" width="8" height="4.342857" fill="#94a3b8"/>
+<path d="M 187 547.657143 L 190 545.157143 L 198 545.157143 L 195 547.657143 Z" fill="#cbd5e1"/>
+<path d="M 195 552 L 195 547.657143 L 198 545.157143 L 198 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="185" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-13">13</text>
+<rect x="211" y="550.914286" width="8" height="1.085714" fill="#94a3b8"/>
+<path d="M 211 550.914286 L 214 548.414286 L 222 548.414286 L 219 550.914286 Z" fill="#cbd5e1"/>
+<path d="M 219 552 L 219 550.914286 L 222 548.414286 L 222 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="209" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-14">14</text>
+<rect x="224" y="549.828571" width="8" height="2.171429" fill="#0ea5e9"/>
+<path d="M 224 549.828571 L 227 547.328571 L 235 547.328571 L 232 549.828571 Z" fill="#7dd3fc"/>
+<path d="M 232 552 L 232 549.828571 L 235 547.328571 L 235 549.5 Z" fill="#0284c7"/>
+<rect x="235" y="543.314286" width="8" height="8.685714" fill="#94a3b8"/>
+<path d="M 235 543.314286 L 238 540.814286 L 246 540.814286 L 243 543.314286 Z" fill="#cbd5e1"/>
+<path d="M 243 552 L 243 543.314286 L 246 540.814286 L 246 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="233" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-15">15</text>
+<rect x="259" y="546.571429" width="8" height="5.428571" fill="#94a3b8"/>
+<path d="M 259 546.571429 L 262 544.071429 L 270 544.071429 L 267 546.571429 Z" fill="#cbd5e1"/>
+<path d="M 267 552 L 267 546.571429 L 270 544.071429 L 270 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="257" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-16">16</text>
+<rect x="283" y="549.828571" width="8" height="2.171429" fill="#94a3b8"/>
+<path d="M 283 549.828571 L 286 547.328571 L 294 547.328571 L 291 549.828571 Z" fill="#cbd5e1"/>
+<path d="M 291 552 L 291 549.828571 L 294 547.328571 L 294 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="281" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-17">17</text>
+<rect x="307" y="547.657143" width="8" height="4.342857" fill="#94a3b8"/>
+<path d="M 307 547.657143 L 310 545.157143 L 318 545.157143 L 315 547.657143 Z" fill="#cbd5e1"/>
+<path d="M 315 552 L 315 547.657143 L 318 545.157143 L 318 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="305" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-18">18</text>
+<rect x="331" y="545.485714" width="8" height="6.514286" fill="#94a3b8"/>
+<path d="M 331 545.485714 L 334 542.985714 L 342 542.985714 L 339 545.485714 Z" fill="#cbd5e1"/>
+<path d="M 339 552 L 339 545.485714 L 342 542.985714 L 342 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="329" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-19">19</text>
+<rect x="355" y="546.571429" width="8" height="5.428571" fill="#94a3b8"/>
+<path d="M 355 546.571429 L 358 544.071429 L 366 544.071429 L 363 546.571429 Z" fill="#cbd5e1"/>
+<path d="M 363 552 L 363 546.571429 L 366 544.071429 L 366 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="353" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-20">20</text>
+<rect x="379" y="536.8" width="8" height="15.2" fill="#94a3b8"/>
+<path d="M 379 536.8 L 382 534.3 L 390 534.3 L 387 536.8 Z" fill="#cbd5e1"/>
+<path d="M 387 552 L 387 536.8 L 390 534.3 L 390 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="377" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-21">21</text>
+<rect x="403" y="533.542857" width="8" height="18.457143" fill="#94a3b8"/>
+<path d="M 403 533.542857 L 406 531.042857 L 414 531.042857 L 411 533.542857 Z" fill="#cbd5e1"/>
+<path d="M 411 552 L 411 533.542857 L 414 531.042857 L 414 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="401" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-22">22</text>
+<rect x="427" y="548.742857" width="8" height="3.257143" fill="#94a3b8"/>
+<path d="M 427 548.742857 L 430 546.242857 L 438 546.242857 L 435 548.742857 Z" fill="#cbd5e1"/>
+<path d="M 435 552 L 435 548.742857 L 438 546.242857 L 438 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="425" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-23">23</text>
+<rect x="451" y="543.314286" width="8" height="8.685714" fill="#94a3b8"/>
+<path d="M 451 543.314286 L 454 540.814286 L 462 540.814286 L 459 543.314286 Z" fill="#cbd5e1"/>
+<path d="M 459 552 L 459 543.314286 L 462 540.814286 L 462 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="449" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-24">24</text>
+<rect x="475" y="527.028571" width="8" height="24.971429" fill="#94a3b8"/>
+<path d="M 475 527.028571 L 478 524.528571 L 486 524.528571 L 483 527.028571 Z" fill="#cbd5e1"/>
+<path d="M 483 552 L 483 527.028571 L 486 524.528571 L 486 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="473" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-25">25</text>
 <rect x="499" y="527.028571" width="8" height="24.971429" fill="#94a3b8"/>
 <path d="M 499 527.028571 L 502 524.528571 L 510 524.528571 L 507 527.028571 Z" fill="#cbd5e1"/>
 <path d="M 507 552 L 507 527.028571 L 510 524.528571 L 510 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="497" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-25">25</text>
-<rect x="523" y="527.028571" width="8" height="24.971429" fill="#94a3b8"/>
-<path d="M 523 527.028571 L 526 524.528571 L 534 524.528571 L 531 527.028571 Z" fill="#cbd5e1"/>
-<path d="M 531 552 L 531 527.028571 L 534 524.528571 L 534 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="521" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-26">26</text>
-<rect x="547" y="531.371429" width="8" height="20.628571" fill="#94a3b8"/>
-<path d="M 547 531.371429 L 550 528.871429 L 558 528.871429 L 555 531.371429 Z" fill="#cbd5e1"/>
-<path d="M 555 552 L 555 531.371429 L 558 528.871429 L 558 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="545" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-27">27</text>
-<rect x="571" y="537.885714" width="8" height="14.114286" fill="#94a3b8"/>
-<path d="M 571 537.885714 L 574 535.385714 L 582 535.385714 L 579 537.885714 Z" fill="#cbd5e1"/>
-<path d="M 579 552 L 579 537.885714 L 582 535.385714 L 582 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="569" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-28">28</text>
-<rect x="595" y="533.542857" width="8" height="18.457143" fill="#94a3b8"/>
-<path d="M 595 533.542857 L 598 531.042857 L 606 531.042857 L 603 533.542857 Z" fill="#cbd5e1"/>
-<path d="M 603 552 L 603 533.542857 L 606 531.042857 L 606 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="593" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-29">29</text>
-<rect x="619" y="545.485714" width="8" height="6.514286" fill="#94a3b8"/>
-<path d="M 619 545.485714 L 622 542.985714 L 630 542.985714 L 627 545.485714 Z" fill="#cbd5e1"/>
-<path d="M 627 552 L 627 545.485714 L 630 542.985714 L 630 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="617" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-30">30</text>
-<rect x="643" y="546.571429" width="8" height="5.428571" fill="#94a3b8"/>
-<path d="M 643 546.571429 L 646 544.071429 L 654 544.071429 L 651 546.571429 Z" fill="#cbd5e1"/>
-<path d="M 651 552 L 651 546.571429 L 654 544.071429 L 654 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="641" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-01">01</text>
-<rect x="667" y="537.885714" width="8" height="14.114286" fill="#94a3b8"/>
-<path d="M 667 537.885714 L 670 535.385714 L 678 535.385714 L 675 537.885714 Z" fill="#cbd5e1"/>
-<path d="M 675 552 L 675 537.885714 L 678 535.385714 L 678 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="665" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-02">02</text>
-<rect x="691" y="525.942857" width="8" height="26.057143" fill="#94a3b8"/>
-<path d="M 691 525.942857 L 694 523.442857 L 702 523.442857 L 699 525.942857 Z" fill="#cbd5e1"/>
-<path d="M 699 552 L 699 525.942857 L 702 523.442857 L 702 549.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="689" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-03">03</text>
-<text x="30" y="646" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="600" fill="#52647a" text-anchor="start">Dec 04, 2026 — Dec 31, 2026</text>
+<text class="voxel-date" x="497" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-26">26</text>
+<rect x="523" y="531.371429" width="8" height="20.628571" fill="#94a3b8"/>
+<path d="M 523 531.371429 L 526 528.871429 L 534 528.871429 L 531 531.371429 Z" fill="#cbd5e1"/>
+<path d="M 531 552 L 531 531.371429 L 534 528.871429 L 534 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="521" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-27">27</text>
+<rect x="547" y="537.885714" width="8" height="14.114286" fill="#94a3b8"/>
+<path d="M 547 537.885714 L 550 535.385714 L 558 535.385714 L 555 537.885714 Z" fill="#cbd5e1"/>
+<path d="M 555 552 L 555 537.885714 L 558 535.385714 L 558 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="545" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-28">28</text>
+<rect x="571" y="533.542857" width="8" height="18.457143" fill="#94a3b8"/>
+<path d="M 571 533.542857 L 574 531.042857 L 582 531.042857 L 579 533.542857 Z" fill="#cbd5e1"/>
+<path d="M 579 552 L 579 533.542857 L 582 531.042857 L 582 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="569" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-29">29</text>
+<rect x="595" y="545.485714" width="8" height="6.514286" fill="#94a3b8"/>
+<path d="M 595 545.485714 L 598 542.985714 L 606 542.985714 L 603 545.485714 Z" fill="#cbd5e1"/>
+<path d="M 603 552 L 603 545.485714 L 606 542.985714 L 606 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="593" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-11-30">30</text>
+<rect x="619" y="546.571429" width="8" height="5.428571" fill="#94a3b8"/>
+<path d="M 619 546.571429 L 622 544.071429 L 630 544.071429 L 627 546.571429 Z" fill="#cbd5e1"/>
+<path d="M 627 552 L 627 546.571429 L 630 544.071429 L 630 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="617" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-01">01</text>
+<rect x="643" y="537.885714" width="8" height="14.114286" fill="#94a3b8"/>
+<path d="M 643 537.885714 L 646 535.385714 L 654 535.385714 L 651 537.885714 Z" fill="#cbd5e1"/>
+<path d="M 651 552 L 651 537.885714 L 654 535.385714 L 654 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="641" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-02">02</text>
+<rect x="667" y="525.942857" width="8" height="26.057143" fill="#94a3b8"/>
+<path d="M 667 525.942857 L 670 523.442857 L 678 523.442857 L 675 525.942857 Z" fill="#cbd5e1"/>
+<path d="M 675 552 L 675 525.942857 L 678 523.442857 L 678 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="665" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-03">03</text>
+<rect x="691" y="532.457143" width="8" height="19.542857" fill="#94a3b8"/>
+<path d="M 691 532.457143 L 694 529.957143 L 702 529.957143 L 699 532.457143 Z" fill="#cbd5e1"/>
+<path d="M 699 552 L 699 532.457143 L 702 529.957143 L 702 549.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="689" y="611" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-04">04</text>
+<text x="30" y="646" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="14" font-weight="600" fill="#52647a" text-anchor="start">Dec 05, 2026 — Jan 01, 2027</text>
 <path class="terrain-top" d="M 30 740 l 18 -12 h 680 l -18 12 Z" fill="#5b8c32"/>
 <path d="M 30 740 l 18 -12" stroke="#6fa83e" stroke-width="1"/>
 <path d="M 54 740 l 18 -12" stroke="#6fa83e" stroke-width="1"/>
@@ -868,117 +868,117 @@
 <rect x="311" y="760" width="3" height="3" rx="0" fill="#7dd3fc"/>
 <rect x="546" y="763" width="5" height="4" rx="0" fill="#0284c7"/>
 <rect x="551" y="760" width="3" height="3" rx="0" fill="#7dd3fc"/>
-<rect x="43" y="720.457143" width="8" height="19.542857" fill="#94a3b8"/>
-<path d="M 43 720.457143 L 46 717.957143 L 54 717.957143 L 51 720.457143 Z" fill="#cbd5e1"/>
-<path d="M 51 740 L 51 720.457143 L 54 717.957143 L 54 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="41" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-04">04</text>
-<rect x="67" y="719.371429" width="8" height="20.628571" fill="#94a3b8"/>
-<path d="M 67 719.371429 L 70 716.871429 L 78 716.871429 L 75 719.371429 Z" fill="#cbd5e1"/>
-<path d="M 75 740 L 75 719.371429 L 78 716.871429 L 78 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="65" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-05">05</text>
-<rect x="91" y="720.457143" width="8" height="19.542857" fill="#94a3b8"/>
-<path d="M 91 720.457143 L 94 717.957143 L 102 717.957143 L 99 720.457143 Z" fill="#cbd5e1"/>
-<path d="M 99 740 L 99 720.457143 L 102 717.957143 L 102 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="89" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-06">06</text>
-<rect x="115" y="738.914286" width="8" height="1.085714" fill="#94a3b8"/>
-<path d="M 115 738.914286 L 118 736.414286 L 126 736.414286 L 123 738.914286 Z" fill="#cbd5e1"/>
-<path d="M 123 740 L 123 738.914286 L 126 736.414286 L 126 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="113" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-07">07</text>
-<rect x="139" y="736.742857" width="8" height="3.257143" fill="#94a3b8"/>
-<path d="M 139 736.742857 L 142 734.242857 L 150 734.242857 L 147 736.742857 Z" fill="#cbd5e1"/>
-<path d="M 147 740 L 147 736.742857 L 150 734.242857 L 150 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="137" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-08">08</text>
-<rect x="152" y="739" width="19" height="1" rx="0" fill="#c2d3e5"/>
-<text class="voxel-date" x="161" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-09">09</text>
-<rect x="187" y="736.742857" width="8" height="3.257143" fill="#94a3b8"/>
-<path d="M 187 736.742857 L 190 734.242857 L 198 734.242857 L 195 736.742857 Z" fill="#cbd5e1"/>
-<path d="M 195 740 L 195 736.742857 L 198 734.242857 L 198 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="185" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-10">10</text>
-<rect x="211" y="731.314286" width="8" height="8.685714" fill="#94a3b8"/>
-<path d="M 211 731.314286 L 214 728.814286 L 222 728.814286 L 219 731.314286 Z" fill="#cbd5e1"/>
-<path d="M 219 740 L 219 731.314286 L 222 728.814286 L 222 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="209" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-11">11</text>
-<rect x="235" y="738.914286" width="8" height="1.085714" fill="#94a3b8"/>
-<path d="M 235 738.914286 L 238 736.414286 L 246 736.414286 L 243 738.914286 Z" fill="#cbd5e1"/>
-<path d="M 243 740 L 243 738.914286 L 246 736.414286 L 246 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="233" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-12">12</text>
-<rect x="259" y="715.028571" width="8" height="24.971429" fill="#94a3b8"/>
-<path d="M 259 715.028571 L 262 712.528571 L 270 712.528571 L 267 715.028571 Z" fill="#cbd5e1"/>
-<path d="M 267 740 L 267 715.028571 L 270 712.528571 L 270 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="257" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-13">13</text>
-<rect x="283" y="730.228571" width="8" height="9.771429" fill="#94a3b8"/>
-<path d="M 283 730.228571 L 286 727.728571 L 294 727.728571 L 291 730.228571 Z" fill="#cbd5e1"/>
-<path d="M 291 740 L 291 730.228571 L 294 727.728571 L 294 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="281" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-14">14</text>
-<rect x="307" y="666.171429" width="8" height="73.828571" fill="#94a3b8"/>
-<path d="M 307 666.171429 L 310 663.671429 L 318 663.671429 L 315 666.171429 Z" fill="#cbd5e1"/>
-<path d="M 315 740 L 315 666.171429 L 318 663.671429 L 318 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="305" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-15">15</text>
-<rect x="331" y="694.4" width="8" height="45.6" fill="#94a3b8"/>
-<path d="M 331 694.4 L 334 691.9 L 342 691.9 L 339 694.4 Z" fill="#cbd5e1"/>
-<path d="M 339 740 L 339 694.4 L 342 691.9 L 342 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="329" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-16">16</text>
-<rect x="355" y="704.171429" width="8" height="35.828571" fill="#94a3b8"/>
-<path d="M 355 704.171429 L 358 701.671429 L 366 701.671429 L 363 704.171429 Z" fill="#cbd5e1"/>
-<path d="M 363 740 L 363 704.171429 L 366 701.671429 L 366 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="353" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-17">17</text>
-<rect x="379" y="703.085714" width="8" height="36.914286" fill="#94a3b8"/>
-<path d="M 379 703.085714 L 382 700.585714 L 390 700.585714 L 387 703.085714 Z" fill="#cbd5e1"/>
-<path d="M 387 740 L 387 703.085714 L 390 700.585714 L 390 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="377" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-18">18</text>
-<rect x="403" y="685.714286" width="8" height="54.285714" fill="#94a3b8"/>
-<path d="M 403 685.714286 L 406 683.214286 L 414 683.214286 L 411 685.714286 Z" fill="#cbd5e1"/>
-<path d="M 411 740 L 411 685.714286 L 414 683.214286 L 414 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="401" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-19">19</text>
-<rect x="427" y="731.314286" width="8" height="8.685714" fill="#94a3b8"/>
-<path d="M 427 731.314286 L 430 728.814286 L 438 728.814286 L 435 731.314286 Z" fill="#cbd5e1"/>
-<path d="M 435 740 L 435 731.314286 L 438 728.814286 L 438 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="425" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-20">20</text>
-<rect x="451" y="698.742857" width="8" height="41.257143" fill="#94a3b8"/>
-<path d="M 451 698.742857 L 454 696.242857 L 462 696.242857 L 459 698.742857 Z" fill="#cbd5e1"/>
-<path d="M 459 740 L 459 698.742857 L 462 696.242857 L 462 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="449" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-21">21</text>
-<rect x="475" y="729.142857" width="8" height="10.857143" fill="#94a3b8"/>
-<path d="M 475 729.142857 L 478 726.642857 L 486 726.642857 L 483 729.142857 Z" fill="#cbd5e1"/>
-<path d="M 483 740 L 483 729.142857 L 486 726.642857 L 486 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="473" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-22">22</text>
-<rect x="499" y="718.285714" width="8" height="21.714286" fill="#94a3b8"/>
-<path d="M 499 718.285714 L 502 715.785714 L 510 715.785714 L 507 718.285714 Z" fill="#cbd5e1"/>
-<path d="M 507 740 L 507 718.285714 L 510 715.785714 L 510 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="497" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-23">23</text>
-<rect x="523" y="734.571429" width="8" height="5.428571" fill="#94a3b8"/>
-<path d="M 523 734.571429 L 526 732.071429 L 534 732.071429 L 531 734.571429 Z" fill="#cbd5e1"/>
-<path d="M 531 740 L 531 734.571429 L 534 732.071429 L 534 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="521" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-24">24</text>
-<rect x="536" y="739" width="19" height="1" rx="0" fill="#c2d3e5"/>
-<text class="voxel-date" x="545" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-25">25</text>
-<rect x="571" y="719.371429" width="8" height="20.628571" fill="#94a3b8"/>
-<path d="M 571 719.371429 L 574 716.871429 L 582 716.871429 L 579 719.371429 Z" fill="#cbd5e1"/>
-<path d="M 579 740 L 579 719.371429 L 582 716.871429 L 582 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="569" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-26">26</text>
-<rect x="595" y="731.314286" width="8" height="8.685714" fill="#94a3b8"/>
-<path d="M 595 731.314286 L 598 728.814286 L 606 728.814286 L 603 731.314286 Z" fill="#cbd5e1"/>
-<path d="M 603 740 L 603 731.314286 L 606 728.814286 L 606 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="593" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-27">27</text>
-<rect x="608" y="737.828571" width="8" height="2.171429" fill="#0ea5e9"/>
-<path d="M 608 737.828571 L 611 735.328571 L 619 735.328571 L 616 737.828571 Z" fill="#7dd3fc"/>
-<path d="M 616 740 L 616 737.828571 L 619 735.328571 L 619 737.5 Z" fill="#0284c7"/>
-<rect x="619" y="695.485714" width="8" height="44.514286" fill="#94a3b8"/>
-<path d="M 619 695.485714 L 622 692.985714 L 630 692.985714 L 627 695.485714 Z" fill="#cbd5e1"/>
-<path d="M 627 740 L 627 695.485714 L 630 692.985714 L 630 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="617" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-28">28</text>
-<rect x="643" y="698.742857" width="8" height="41.257143" fill="#94a3b8"/>
-<path d="M 643 698.742857 L 646 696.242857 L 654 696.242857 L 651 698.742857 Z" fill="#cbd5e1"/>
-<path d="M 651 740 L 651 698.742857 L 654 696.242857 L 654 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="641" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-29">29</text>
-<rect x="667" y="726.971429" width="8" height="13.028571" fill="#94a3b8"/>
-<path d="M 667 726.971429 L 670 724.471429 L 678 724.471429 L 675 726.971429 Z" fill="#cbd5e1"/>
-<path d="M 675 740 L 675 726.971429 L 678 724.471429 L 678 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="665" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-30">30</text>
-<rect x="691" y="738.914286" width="8" height="1.085714" fill="#94a3b8"/>
-<path d="M 691 738.914286 L 694 736.414286 L 702 736.414286 L 699 738.914286 Z" fill="#cbd5e1"/>
-<path d="M 699 740 L 699 738.914286 L 702 736.414286 L 702 737.5 Z" fill="#64748b"/>
-<text class="voxel-date" x="689" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-31">31</text>
+<rect x="43" y="719.371429" width="8" height="20.628571" fill="#94a3b8"/>
+<path d="M 43 719.371429 L 46 716.871429 L 54 716.871429 L 51 719.371429 Z" fill="#cbd5e1"/>
+<path d="M 51 740 L 51 719.371429 L 54 716.871429 L 54 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="41" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-05">05</text>
+<rect x="67" y="720.457143" width="8" height="19.542857" fill="#94a3b8"/>
+<path d="M 67 720.457143 L 70 717.957143 L 78 717.957143 L 75 720.457143 Z" fill="#cbd5e1"/>
+<path d="M 75 740 L 75 720.457143 L 78 717.957143 L 78 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="65" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-06">06</text>
+<rect x="91" y="738.914286" width="8" height="1.085714" fill="#94a3b8"/>
+<path d="M 91 738.914286 L 94 736.414286 L 102 736.414286 L 99 738.914286 Z" fill="#cbd5e1"/>
+<path d="M 99 740 L 99 738.914286 L 102 736.414286 L 102 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="89" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-07">07</text>
+<rect x="115" y="736.742857" width="8" height="3.257143" fill="#94a3b8"/>
+<path d="M 115 736.742857 L 118 734.242857 L 126 734.242857 L 123 736.742857 Z" fill="#cbd5e1"/>
+<path d="M 123 740 L 123 736.742857 L 126 734.242857 L 126 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="113" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-08">08</text>
+<rect x="128" y="739" width="19" height="1" rx="0" fill="#c2d3e5"/>
+<text class="voxel-date" x="137" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-09">09</text>
+<rect x="163" y="736.742857" width="8" height="3.257143" fill="#94a3b8"/>
+<path d="M 163 736.742857 L 166 734.242857 L 174 734.242857 L 171 736.742857 Z" fill="#cbd5e1"/>
+<path d="M 171 740 L 171 736.742857 L 174 734.242857 L 174 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="161" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-10">10</text>
+<rect x="187" y="731.314286" width="8" height="8.685714" fill="#94a3b8"/>
+<path d="M 187 731.314286 L 190 728.814286 L 198 728.814286 L 195 731.314286 Z" fill="#cbd5e1"/>
+<path d="M 195 740 L 195 731.314286 L 198 728.814286 L 198 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="185" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-11">11</text>
+<rect x="211" y="738.914286" width="8" height="1.085714" fill="#94a3b8"/>
+<path d="M 211 738.914286 L 214 736.414286 L 222 736.414286 L 219 738.914286 Z" fill="#cbd5e1"/>
+<path d="M 219 740 L 219 738.914286 L 222 736.414286 L 222 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="209" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-12">12</text>
+<rect x="235" y="715.028571" width="8" height="24.971429" fill="#94a3b8"/>
+<path d="M 235 715.028571 L 238 712.528571 L 246 712.528571 L 243 715.028571 Z" fill="#cbd5e1"/>
+<path d="M 243 740 L 243 715.028571 L 246 712.528571 L 246 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="233" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-13">13</text>
+<rect x="259" y="730.228571" width="8" height="9.771429" fill="#94a3b8"/>
+<path d="M 259 730.228571 L 262 727.728571 L 270 727.728571 L 267 730.228571 Z" fill="#cbd5e1"/>
+<path d="M 267 740 L 267 730.228571 L 270 727.728571 L 270 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="257" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-14">14</text>
+<rect x="283" y="666.171429" width="8" height="73.828571" fill="#94a3b8"/>
+<path d="M 283 666.171429 L 286 663.671429 L 294 663.671429 L 291 666.171429 Z" fill="#cbd5e1"/>
+<path d="M 291 740 L 291 666.171429 L 294 663.671429 L 294 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="281" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-15">15</text>
+<rect x="307" y="694.4" width="8" height="45.6" fill="#94a3b8"/>
+<path d="M 307 694.4 L 310 691.9 L 318 691.9 L 315 694.4 Z" fill="#cbd5e1"/>
+<path d="M 315 740 L 315 694.4 L 318 691.9 L 318 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="305" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-16">16</text>
+<rect x="331" y="704.171429" width="8" height="35.828571" fill="#94a3b8"/>
+<path d="M 331 704.171429 L 334 701.671429 L 342 701.671429 L 339 704.171429 Z" fill="#cbd5e1"/>
+<path d="M 339 740 L 339 704.171429 L 342 701.671429 L 342 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="329" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-17">17</text>
+<rect x="355" y="703.085714" width="8" height="36.914286" fill="#94a3b8"/>
+<path d="M 355 703.085714 L 358 700.585714 L 366 700.585714 L 363 703.085714 Z" fill="#cbd5e1"/>
+<path d="M 363 740 L 363 703.085714 L 366 700.585714 L 366 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="353" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-18">18</text>
+<rect x="379" y="685.714286" width="8" height="54.285714" fill="#94a3b8"/>
+<path d="M 379 685.714286 L 382 683.214286 L 390 683.214286 L 387 685.714286 Z" fill="#cbd5e1"/>
+<path d="M 387 740 L 387 685.714286 L 390 683.214286 L 390 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="377" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-19">19</text>
+<rect x="403" y="731.314286" width="8" height="8.685714" fill="#94a3b8"/>
+<path d="M 403 731.314286 L 406 728.814286 L 414 728.814286 L 411 731.314286 Z" fill="#cbd5e1"/>
+<path d="M 411 740 L 411 731.314286 L 414 728.814286 L 414 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="401" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-20">20</text>
+<rect x="427" y="698.742857" width="8" height="41.257143" fill="#94a3b8"/>
+<path d="M 427 698.742857 L 430 696.242857 L 438 696.242857 L 435 698.742857 Z" fill="#cbd5e1"/>
+<path d="M 435 740 L 435 698.742857 L 438 696.242857 L 438 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="425" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-21">21</text>
+<rect x="451" y="729.142857" width="8" height="10.857143" fill="#94a3b8"/>
+<path d="M 451 729.142857 L 454 726.642857 L 462 726.642857 L 459 729.142857 Z" fill="#cbd5e1"/>
+<path d="M 459 740 L 459 729.142857 L 462 726.642857 L 462 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="449" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-22">22</text>
+<rect x="475" y="718.285714" width="8" height="21.714286" fill="#94a3b8"/>
+<path d="M 475 718.285714 L 478 715.785714 L 486 715.785714 L 483 718.285714 Z" fill="#cbd5e1"/>
+<path d="M 483 740 L 483 718.285714 L 486 715.785714 L 486 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="473" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-23">23</text>
+<rect x="499" y="734.571429" width="8" height="5.428571" fill="#94a3b8"/>
+<path d="M 499 734.571429 L 502 732.071429 L 510 732.071429 L 507 734.571429 Z" fill="#cbd5e1"/>
+<path d="M 507 740 L 507 734.571429 L 510 732.071429 L 510 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="497" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-24">24</text>
+<rect x="512" y="739" width="19" height="1" rx="0" fill="#c2d3e5"/>
+<text class="voxel-date" x="521" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-25">25</text>
+<rect x="547" y="719.371429" width="8" height="20.628571" fill="#94a3b8"/>
+<path d="M 547 719.371429 L 550 716.871429 L 558 716.871429 L 555 719.371429 Z" fill="#cbd5e1"/>
+<path d="M 555 740 L 555 719.371429 L 558 716.871429 L 558 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="545" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-26">26</text>
+<rect x="571" y="731.314286" width="8" height="8.685714" fill="#94a3b8"/>
+<path d="M 571 731.314286 L 574 728.814286 L 582 728.814286 L 579 731.314286 Z" fill="#cbd5e1"/>
+<path d="M 579 740 L 579 731.314286 L 582 728.814286 L 582 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="569" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-27">27</text>
+<rect x="584" y="737.828571" width="8" height="2.171429" fill="#0ea5e9"/>
+<path d="M 584 737.828571 L 587 735.328571 L 595 735.328571 L 592 737.828571 Z" fill="#7dd3fc"/>
+<path d="M 592 740 L 592 737.828571 L 595 735.328571 L 595 737.5 Z" fill="#0284c7"/>
+<rect x="595" y="695.485714" width="8" height="44.514286" fill="#94a3b8"/>
+<path d="M 595 695.485714 L 598 692.985714 L 606 692.985714 L 603 695.485714 Z" fill="#cbd5e1"/>
+<path d="M 603 740 L 603 695.485714 L 606 692.985714 L 606 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="593" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-28">28</text>
+<rect x="619" y="698.742857" width="8" height="41.257143" fill="#94a3b8"/>
+<path d="M 619 698.742857 L 622 696.242857 L 630 696.242857 L 627 698.742857 Z" fill="#cbd5e1"/>
+<path d="M 627 740 L 627 698.742857 L 630 696.242857 L 630 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="617" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-29">29</text>
+<rect x="643" y="726.971429" width="8" height="13.028571" fill="#94a3b8"/>
+<path d="M 643 726.971429 L 646 724.471429 L 654 724.471429 L 651 726.971429 Z" fill="#cbd5e1"/>
+<path d="M 651 740 L 651 726.971429 L 654 724.471429 L 654 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="641" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-30">30</text>
+<rect x="667" y="734.571429" width="8" height="5.428571" fill="#94a3b8"/>
+<path d="M 667 734.571429 L 670 732.071429 L 678 732.071429 L 675 734.571429 Z" fill="#cbd5e1"/>
+<path d="M 675 740 L 675 734.571429 L 678 732.071429 L 678 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="665" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2026-12-31">31</text>
+<rect x="691" y="735.657143" width="8" height="4.342857" fill="#94a3b8"/>
+<path d="M 691 735.657143 L 694 733.157143 L 702 733.157143 L 699 735.657143 Z" fill="#cbd5e1"/>
+<path d="M 699 740 L 699 735.657143 L 702 733.157143 L 702 737.5 Z" fill="#64748b"/>
+<text class="voxel-date" x="689" y="799" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle" fill="#52647a" aria-label="2027-01-01">01</text>
 <rect x="734" y="309" width="4" height="467" rx="0" fill="#765036"/>
 <rect x="738" y="309" width="2" height="467" rx="0" fill="#a47d4d"/>
 <rect x="799" y="309" width="4" height="467" rx="0" fill="#765036"/>
@@ -1126,20 +1126,20 @@
 <rect x="24" y="982" width="10" height="10" fill="#f59e0b" rx="2"/>
 <rect x="27" y="985" width="4" height="4" fill="#fef08a"/>
 <rect x="40" y="980" width="171" height="22" rx="2" fill="#fff0bd"/>
-<text x="48" y="996" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="600" fill="#52647a" text-anchor="start" letter-spacing="0.2">Evidence (all records: 3509)</text>
+<text x="48" y="996" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="600" fill="#52647a" text-anchor="start" letter-spacing="0.2">Evidence (all records: 3517)</text>
 <rect x="24" y="1024" width="782" height="4" fill="#6e7681" opacity="0.75"/>
-<path d="M 24 1016 L 26 1014 L 347 1014 L 345 1016 Z" fill="#0550ae" opacity="0.6"/>
-<rect x="24" y="1016" width="321" height="8" rx="2" fill="#0550ae"/>
-<path d="M 347 1016 L 349 1014 L 808 1014 L 806 1016 Z" fill="#6e7781" opacity="0.6"/>
-<rect x="347" y="1016" width="459" height="8" rx="2" fill="#6e7781"/>
+<path d="M 24 1016 L 26 1014 L 346 1014 L 344 1016 Z" fill="#0550ae" opacity="0.6"/>
+<rect x="24" y="1016" width="320" height="8" rx="2" fill="#0550ae"/>
+<path d="M 346 1016 L 348 1014 L 808 1014 L 806 1016 Z" fill="#6e7781" opacity="0.6"/>
+<rect x="346" y="1016" width="460" height="8" rx="2" fill="#6e7781"/>
 <path d="M 806 1016 L 808 1014 L 808 1022 L 806 1024 Z" fill="#6e7781" opacity="0.4"/>
 <rect x="24" y="1037" width="8" height="8" rx="1" fill="#0550ae"/>
 <text x="36" y="1044" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#172033" text-anchor="start">declared 1444</text>
 <rect x="130" y="1037" width="8" height="8" rx="1" fill="#6e7781"/>
-<text x="142" y="1044" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#172033" text-anchor="start">unknown 2065</text>
+<text x="142" y="1044" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#172033" text-anchor="start">unknown 2073</text>
 <rect x="24" y="1061" width="8" height="8" rx="1" fill="#52647a"/>
 <text x="36" y="1068" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">All activity explicitly publishable</text>
 <line x1="24" y1="1100" x2="806" y2="1100" stroke="#c2d3e5"/>
-<text x="24" y="1124" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">Generated 2026-12-31 · aiprofile</text>
+<text x="24" y="1124" font-family="'IBM Plex Mono', 'Cascadia Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">Generated 2027-01-01 · aiprofile</text>
 <text x="24" y="1140" font-family="'IBM Plex Sans', 'Aptos', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif" font-size="12" font-weight="400" fill="#52647a" text-anchor="start">One commit may include several AI actor presences (one per provider/tool).</text>
 </svg>
